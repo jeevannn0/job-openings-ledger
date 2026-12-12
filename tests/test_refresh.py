@@ -1843,7 +1843,7 @@ class PushTests(unittest.TestCase):
             self.assertIn(snippet, script, snippet)
         # Four network calls on the whole page: this registration, the marks sync and the JD sheet's on-demand
         # description fetch (all to the same Worker), and the site's own alerts.json for the newer-refresh check.
-        self.assertEqual(script.count("fetch("), 5)
+        self.assertEqual(script.count("fetch("), 6)
         self.assertIn('fetch(JD_URL+"?u="+encodeURIComponent(u),{mode:"cors"})', script)
         self.assertNotIn("serviceWorker", self.doc)                          # declarative push: no worker
         style = style_of(self.doc)
@@ -4877,7 +4877,7 @@ class SourceHealthTests(unittest.TestCase):
         # (or removing) this device's push subscription, the sync route carrying the reader's marks between their
         # paired devices, and the JD sheet asking for one posting's description. Nothing else is fetched.
         self.assertEqual(re.findall(r"\bfetch\(([^,)]*)", doc), ['"alerts.json"', "PUSH_URL", "SYNC_URL", 'JD_URL+"?u="+encodeURIComponent(u',
-                                                                 'RESUME_URL+"/api/scores"'])
+                                                                 'RESUME_URL+"/api/scores"', 'RESUME_URL+"/api/brand"'])
         # The only <link>s name this site's own web app manifest and Home Screen icon by relative path (the page
         # still names no host); nothing else is linked, preloaded or prefetched.
         self.assertEqual(re.findall(r"<link\b[^>]*>", doc), ['<link rel="manifest" href="manifest.webmanifest">',
@@ -5739,9 +5739,9 @@ class SourceHealthTests(unittest.TestCase):
             self.assertLess(max(secs(t) for t in times), 0.6, decl)
         for name in ("boot-in", "led-pulse", "dialog-pop-in", "overlay-fade-in", "sheet-up", "pxin", "blink", "glitch-x",
                      "glitch-a", "glitch-b", "nv-on", "nv-flash", "nv-grain", "nv-type", "nv-cut", "nv-off", "nv-off2",
-                     "jd-rise", "jd-fill", "jd-pop", "jd-slide", "jd-ping", "jd-count", "jd-type"):
+                     "jd-rise", "jd-fill", "jd-pop", "jd-slide", "jd-ping", "jd-count", "jd-type", "brand-spin"):
             self.assertIn(f"@keyframes {name}{{", style)
-        self.assertEqual(style.count("@keyframes"), 24)
+        self.assertEqual(style.count("@keyframes"), 25)              # brand-spin: the 3D logo marker, one turn
         # The reveal stagger is 40ms per card, applied to the first 12 cards on the first render only; the
         # terminal's six output blocks and prompt stagger by 70ms and all finish within .7s.
         self.assertEqual(re.findall(r"animation-delay:([^;}]+)", effects), ["calc(var(--i)*40ms)",
@@ -6098,7 +6098,14 @@ class SourceHealthTests(unittest.TestCase):
                         'out.addEventListener("click",e=>{const a=e.target.closest("a.ap");if(!a||!k9r)return;',
                         '"_blank","noopener")'):
             self.assertIn(snippet, script, snippet)
-        self.assertEqual(script.count("k9r"), 11)
+        self.assertEqual(script.count("k9r"), 14)
+        # The 3D logo marker: the sprite comes only from the owner's service, as a blob, on a linked device; the dog
+        # tag stays for everyone else and as the fallback.
+        self.assertIn('fetch(RESUME_URL+"/api/brand",{mode:"cors",headers:{Authorization:"Bearer "+k9r}})', script)
+        self.assertIn('document.documentElement.classList.add("brand")', script)
+        self.assertIn(".brand .dtag .dts{visibility:hidden}", doc)
+        self.assertIn("@keyframes brand-spin{to{background-position-x:100%}}", doc)
+        self.assertNotIn(".webp", doc)                                    # no logo image ships with the public page
         self.assertNotIn('class="ats"', doc.split("<script>")[0])        # no score is ever rendered into the page itself
         self.assertIn('h=`<span class="ats" data-v="${v}" data-c="${s.ok?0:1}" title=', script)
         self.assertIn("${esc(String(s.c))}", script)                    # every score field reaches the DOM escaped or numeric
@@ -6129,7 +6136,7 @@ class SourceHealthTests(unittest.TestCase):
         self.assertNotIn(' hidden><p class="pl"><span class="pu">ops@job-signal</span> <span class="pp">~ %</span> signal me', dialog)
         self.assertEqual(doc.count("<input"), 3)                                     # the search box, the skill list, the code
         self.assertEqual(re.findall(r"\bfetch\(([^,)]*)", doc), ['"alerts.json"', "PUSH_URL", "SYNC_URL", 'JD_URL+"?u="+encodeURIComponent(u',
-                                                                 'RESUME_URL+"/api/scores"'])
+                                                                 'RESUME_URL+"/api/scores"', 'RESUME_URL+"/api/brand"'])
         for snippet in (# Skills are stored as {v: [...], u: epoch ms} (a bare array still reads) so paired devices can tell
                         # which copy is newer; saving stamps it unless the sync is writing what it just received.
                         'let skills=[],skillsU=0;try{const s=JSON.parse(localStorage.getItem("k9skills")||"[]"),v=Array.isArray(s)?s:s.v,'
@@ -6190,8 +6197,9 @@ class SourceHealthTests(unittest.TestCase):
                         '$("#reset").addEventListener("click",reset);render();syncPull();'):
             self.assertIn(snippet, script, snippet)
         self.assertEqual(script.count("k9sync"), 4)                                   # read, two writes, one removal
-        self.assertEqual(script.count("Authorization"), 2)                            # the code travels only as this header
-        self.assertEqual(script.count('Authorization:"Bearer "+syncCode'), 1)           # (the other: the resume-score token)
+        self.assertEqual(script.count("Authorization"), 3)                            # the code travels only as this header
+        self.assertEqual(script.count('Authorization:"Bearer "+syncCode'), 1)           # (the others: the resume-service token)
+        self.assertEqual(script.count('Authorization:"Bearer "+k9r'), 2)
         self.assertNotIn("k9sync", doc.replace(script, ""))                           # the page itself carries no code
         self.assertIn("#me-sync[data-s=on]{color:hsl(var(--ok))}#me-sync{overflow-wrap:anywhere}", style_of(doc))
         self.assertIn(".term-out .me-in{flex:1 1 180px;min-width:0;padding:4px 10px;border:1px solid hsl(var(--t-line));border-radius:7px;"
