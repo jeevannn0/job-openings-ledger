@@ -867,6 +867,7 @@ def load_config(data: dict) -> Config:
         companies.append(name)
         sources[name] = dict(entry)
     needed_link.add(register_host)                    # the page posts a device's subscription there; link-only here
+    needed_link.add("k9-resume." + register_host.split(".", 1)[1])   # the owner's resume service; link-only
     _check(set(hosts) == needed_link, "config: hosts must be exactly the hosts the configured companies use")
     _check({h for h, p in hosts.items() if p.fetch} == needed_fetch,
            "config: fetch must be true exactly for hosts of non-static sources")
@@ -1598,7 +1599,8 @@ def health_js() -> str:
 # Fragments that carry element ids or script data: the template must use each exactly once.
 ONCE_PLACEHOLDERS = frozenset({"JOBS_JS", "EMPTY_JS", "ORDER_JS", "STALE_JS", "AS_OF_JS", "HEALTH_JS", "HEALTH_REF",
                                "HEALTH_SUMMARY", "HEALTH_ROWS", "HEALTH_KEY", "CRON", "STATUS_BLOCK", "LOGOS_JS",
-                               "VAPID_JS", "PUSH_URL_JS", "CITY_JS", "JD_URL_JS", "ROLES_JS", "SYNC_URL_JS"})
+                               "VAPID_JS", "PUSH_URL_JS", "CITY_JS", "JD_URL_JS", "ROLES_JS", "SYNC_URL_JS",
+                               "RESUME_URL_JS"})
 LOGO_PATH = re.compile(r"/[A-Za-z0-9._~/-]*\.(?:png|ico|svg)(?:\?v=\d{1,4})?")   # a plain icon path, nothing else
 
 
@@ -1633,6 +1635,11 @@ def sync_url(config: Config) -> str:
     return config.register_url.rsplit("/", 1)[0] + "/sync"
 
 
+def resume_url(config: Config) -> str:
+    """The owner's private resume service (Worker `k9-resume` on the same workers.dev account as the clock). The page
+    only talks to it on a device the owner linked (a token in that browser's storage); everyone else sees no change."""
+    host = urllib.parse.urlsplit(config.register_url).hostname or ""
+    return "https://k9-resume." + host.split(".", 1)[1]
 def jd_url(config: Config) -> str:
     """The Worker route that fetches one posting's description on demand: the push registry's sibling route
     (same Worker, same origin), so the config names the Worker once. Nothing about a posting is stored here."""
@@ -1728,6 +1735,7 @@ def render(state: State, template: str, config: Config) -> str:
         "PUSH_URL_JS": js_json(config.register_url),       # where a Home Screen web app registers this device
         "JD_URL_JS": js_json(jd_url(config)),              # where the JD sheet fetches a posting's text from
         "SYNC_URL_JS": js_json(sync_url(config)),          # where paired devices meet (the Worker's /sync route)
+        "RESUME_URL_JS": js_json(resume_url(config)),      # the owner's resume service (linked devices only)
         "STALE_JS": js_json(stale_labels(state, config)),
         "AS_OF_JS": js_json(state.as_of.isoformat()),
         "SOURCE_COUNT": str(sum(1 for c in config.companies if config.sources[c]["mode"] != "static")),

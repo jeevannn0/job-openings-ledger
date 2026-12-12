@@ -1658,7 +1658,9 @@ class LogoTests(unittest.TestCase):
         register_host = R.urllib.parse.urlsplit(self.config.register_url).hostname
         apply_only = {R.COMPANY_SPECS[c].apply_host for c in self.config.companies
                       if "{url}" not in R.COMPANY_SPECS[c].apply} - source_hosts
-        self.assertEqual(set(self.config.link_hosts), source_hosts | logo_only | apply_only | {register_host})
+        resume_host = "k9-resume." + register_host.split(".", 1)[1]              # the owner's resume service, link-only
+        self.assertEqual(set(self.config.link_hosts), source_hosts | logo_only | apply_only | {register_host, resume_host})
+        self.assertFalse(self.config.hosts[resume_host].fetch)
         self.assertFalse(self.config.hosts[register_host].fetch)                # the refresh never calls the registry
         for host in apply_only:
             self.assertFalse(self.config.hosts[host].fetch, host)               # apply-only hosts are never fetched
@@ -1841,7 +1843,7 @@ class PushTests(unittest.TestCase):
             self.assertIn(snippet, script, snippet)
         # Four network calls on the whole page: this registration, the marks sync and the JD sheet's on-demand
         # description fetch (all to the same Worker), and the site's own alerts.json for the newer-refresh check.
-        self.assertEqual(script.count("fetch("), 4)
+        self.assertEqual(script.count("fetch("), 5)
         self.assertIn('fetch(JD_URL+"?u="+encodeURIComponent(u),{mode:"cors"})', script)
         self.assertNotIn("serviceWorker", self.doc)                          # declarative push: no worker
         style = style_of(self.doc)
@@ -4874,7 +4876,8 @@ class SourceHealthTests(unittest.TestCase):
         # ledger's own Worker (config push.register_url, an allowlisted host) for a Home Screen web app registering
         # (or removing) this device's push subscription, the sync route carrying the reader's marks between their
         # paired devices, and the JD sheet asking for one posting's description. Nothing else is fetched.
-        self.assertEqual(re.findall(r"\bfetch\(([^,)]*)", doc), ['"alerts.json"', "PUSH_URL", "SYNC_URL", 'JD_URL+"?u="+encodeURIComponent(u'])
+        self.assertEqual(re.findall(r"\bfetch\(([^,)]*)", doc), ['"alerts.json"', "PUSH_URL", "SYNC_URL", 'JD_URL+"?u="+encodeURIComponent(u',
+                                                                 'RESUME_URL+"/api/scores"'])
         # The only <link>s name this site's own web app manifest and Home Screen icon by relative path (the page
         # still names no host); nothing else is linked, preloaded or prefetched.
         self.assertEqual(re.findall(r"<link\b[^>]*>", doc), ['<link rel="manifest" href="manifest.webmanifest">',
@@ -4914,7 +4917,8 @@ class SourceHealthTests(unittest.TestCase):
         # The JD sheet (inside a terminal window) is a dashboard: 16px cards, 10px/8px chips, pill tabs and key.
         jd_css = style[style.index("#jd{--must"):style.index(".jd-s{")]
         self.assertEqual(re.findall(r"border-radius:([^;}]+)", style.replace(jd_css, "")),
-                         ["0", "50%", "10px", "50%", "3px", "5px", "7px", "7px 7px 0 0", "0 0 7px 7px", "5px", "0", "7px"])
+                         ["0", "50%", "10px", "50%", "3px", "5px", "7px", "7px 7px 0 0", "0 0 7px 7px", "5px", "0", "7px",
+                          "50%"])                                       # the ATS score ring on linked devices
         self.assertLessEqual(set(re.findall(r"border-radius:([^;}]+)", jd_css)),
                              {"16px", "3px", "10px", "8px", "4px", "16px 16px 0 0", "999px", "50%", "12px", "2px", "1px"})
         base_rules = dict((tuple(s), b) for s, b in css_rules(media_blocks(style)[0]))
@@ -6072,6 +6076,33 @@ class SourceHealthTests(unittest.TestCase):
         # The public page itself hides nothing: the hide list starts empty and lives in the reader's browser.
         self.assertNotIn("k9hide", doc.replace(script, ""))
 
+    def test_resume_scores_and_apply_route_only_on_a_linked_device(self):
+        """The owner's resume service (Worker k9-resume): on a device he linked from that service (a token handed over
+        once in the URL fragment, kept in localStorage under k9r) the cards show the ATS score of the tailored resume
+        and Apply opens the service's tailoring page. With no token the page makes no request and Apply is unchanged;
+        scores never reach the committed page."""
+        doc = R.render(self.state, self.template, self.config)
+        script = main_script(doc)
+        host = R.urllib.parse.urlsplit(self.config.register_url).hostname
+        self.assertEqual(R.resume_url(self.config), "https://k9-resume." + host.split(".", 1)[1])
+        self.assertEqual(json.loads(re.search(r"\nconst RESUME_URL=(\"[^\"]+\");\n", doc).group(1)), R.resume_url(self.config))
+        self.assertIn("RESUME_URL_JS", R.ONCE_PLACEHOLDERS)
+        self.assertNotIn("k9-resume", self.template)                  # the service reaches the page only as a placeholder
+        self.assertFalse(self.config.hosts["k9-resume." + host.split(".", 1)[1]].fetch)
+        for snippet in ('let k9r="",ats={},atsAt=0;try{const m=/^#k9r=([A-Za-z0-9_-]{40,60})$/.exec(location.hash);if(m){localStorage.setItem("k9r",m[1]);'
+                        'history.replaceState(null,"",location.pathname+location.search)}k9r=localStorage.getItem("k9r")||""}catch(e){}',
+                        'const atsPaint=()=>{if(!k9r)return;',
+                        'atsLoad=async()=>{if(!k9r||Date.now()-atsAt<3e4)return;',
+                        'fetch(RESUME_URL+"/api/scores",{mode:"cors",headers:{Authorization:"Bearer "+k9r}})',
+                        'if(r.status===401){localStorage.removeItem("k9r");k9r="";return}',
+                        'out.addEventListener("click",e=>{const a=e.target.closest("a.ap");if(!a||!k9r)return;',
+                        '"_blank","noopener")'):
+            self.assertIn(snippet, script, snippet)
+        self.assertEqual(script.count("k9r"), 11)
+        self.assertNotIn('class="ats"', doc.split("<script>")[0])        # no score is ever rendered into the page itself
+        self.assertIn('h=`<span class="ats" data-v="${v}" data-c="${s.ok?0:1}" title=', script)
+        self.assertIn("${esc(String(s.c))}", script)                    # every score field reaches the DOM escaped or numeric
+
     def test_signal_me_block_keeps_skills_and_marks_on_the_device(self):
         """Requests › signal me: the reader's skill list (matched against every JD in the sheet) and a summary of
         their marks, with an Export that copies the marks as JSON for the laptop pipeline. Nothing is sent
@@ -6097,7 +6128,8 @@ class SourceHealthTests(unittest.TestCase):
                       '<div class="tb" style="--d:6">', dialog)
         self.assertNotIn(' hidden><p class="pl"><span class="pu">ops@job-signal</span> <span class="pp">~ %</span> signal me', dialog)
         self.assertEqual(doc.count("<input"), 3)                                     # the search box, the skill list, the code
-        self.assertEqual(re.findall(r"\bfetch\(([^,)]*)", doc), ['"alerts.json"', "PUSH_URL", "SYNC_URL", 'JD_URL+"?u="+encodeURIComponent(u'])
+        self.assertEqual(re.findall(r"\bfetch\(([^,)]*)", doc), ['"alerts.json"', "PUSH_URL", "SYNC_URL", 'JD_URL+"?u="+encodeURIComponent(u',
+                                                                 'RESUME_URL+"/api/scores"'])
         for snippet in (# Skills are stored as {v: [...], u: epoch ms} (a bare array still reads) so paired devices can tell
                         # which copy is newer; saving stamps it unless the sync is writing what it just received.
                         'let skills=[],skillsU=0;try{const s=JSON.parse(localStorage.getItem("k9skills")||"[]"),v=Array.isArray(s)?s:s.v,'
@@ -6158,7 +6190,8 @@ class SourceHealthTests(unittest.TestCase):
                         '$("#reset").addEventListener("click",reset);render();syncPull();'):
             self.assertIn(snippet, script, snippet)
         self.assertEqual(script.count("k9sync"), 4)                                   # read, two writes, one removal
-        self.assertEqual(script.count("Authorization"), 1)                            # the code travels only as this header
+        self.assertEqual(script.count("Authorization"), 2)                            # the code travels only as this header
+        self.assertEqual(script.count('Authorization:"Bearer "+syncCode'), 1)           # (the other: the resume-score token)
         self.assertNotIn("k9sync", doc.replace(script, ""))                           # the page itself carries no code
         self.assertIn("#me-sync[data-s=on]{color:hsl(var(--ok))}#me-sync{overflow-wrap:anywhere}", style_of(doc))
         self.assertIn(".term-out .me-in{flex:1 1 180px;min-width:0;padding:4px 10px;border:1px solid hsl(var(--t-line));border-radius:7px;"
