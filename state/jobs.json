@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "as_of": "2026-12-14",
-  "checked_at": "2026-12-14T06:00+05:30",
+  "checked_at": "2026-12-14T09:00+05:30",
   "companies": {
     "Siemens": {
       "status": "ok",
       "detail": "liveness 9/10",
-      "last_success": "2026-12-14T06:00+05:30",
-      "last_attempt": "2026-12-14T06:00+05:30",
+      "last_success": "2026-12-14T09:00+05:30",
+      "last_attempt": "2026-12-14T09:00+05:30",
       "stale_since": null,
       "listing_total": null,
       "last_discovery_attempt": "2026-12-13T18:00+05:30",
@@ -270,14 +270,6 @@
       "removal_hold": null,
       "pulls": [
         {
-          "at": "2026-12-13T15:00+05:30",
-          "result": "accepted",
-          "published": 10,
-          "added": 0,
-          "removed": 0,
-          "took": 51
-        },
-        {
           "at": "2026-12-13T18:00+05:30",
           "result": "accepted",
           "published": 10,
@@ -316,14 +308,22 @@
           "added": 0,
           "removed": 0,
           "took": 47
+        },
+        {
+          "at": "2026-12-14T09:00+05:30",
+          "result": "accepted",
+          "published": 10,
+          "added": 0,
+          "removed": 0,
+          "took": 46
         }
       ]
     },
     "JPMorganChase": {
       "status": "ok",
       "detail": "listing 103",
-      "last_success": "2026-12-14T06:00+05:30",
-      "last_attempt": "2026-12-14T06:00+05:30",
+      "last_success": "2026-12-14T09:00+05:30",
+      "last_attempt": "2026-12-14T09:00+05:30",
       "stale_since": null,
       "listing_total": 103,
       "last_discovery_attempt": null,
@@ -673,14 +673,6 @@
       "removal_hold": null,
       "pulls": [
         {
-          "at": "2026-12-13T15:00+05:30",
-          "result": "accepted",
-          "published": 15,
-          "added": 0,
-          "removed": 0,
-          "took": 29
-        },
-        {
           "at": "2026-12-13T18:00+05:30",
           "result": "accepted",
           "published": 15,
@@ -719,6 +711,14 @@
           "added": 0,
           "removed": 0,
           "took": 30
+        },
+        {
+          "at": "2026-12-14T09:00+05:30",
+          "result": "accepted",
+          "published": 14,
+          "added": 0,
+          "removed": 0,
+          "took": 31
         }
       ]
     },
@@ -726,7 +726,7 @@
       "status": "stale",
       "detail": "workday listing incomplete or unavailable",
       "last_success": "2026-12-02T03:00+05:30",
-      "last_attempt": "2026-12-14T06:00+05:30",
+      "last_attempt": "2026-12-14T09:00+05:30",
       "stale_since": "2026-12-02T06:00+05:30",
       "listing_total": 1104,
       "last_discovery_attempt": null,
@@ -1147,14 +1147,6 @@
       "removal_hold": null,
       "pulls": [
         {
-          "at": "2026-12-13T15:00+05:30",
-          "result": "held",
-          "published": 2,
-          "added": 0,
-          "removed": 0,
-          "took": 17
-        },
-        {
           "at": "2026-12-13T18:00+05:30",
           "result": "held",
           "published": 2,
@@ -1193,28 +1185,28 @@
           "added": 0,
           "removed": 0,
           "took": 13
+        },
+        {
+          "at": "2026-12-14T09:00+05:30",
+          "result": "held",
+          "published": 2,
+          "added": 0,
+          "removed": 0,
+          "took": 10
         }
       ]
     },
     "GE Vernova": {
       "status": "ok",
       "detail": "listing 109",
-      "last_success": "2026-12-14T06:00+05:30",
-      "last_attempt": "2026-12-14T06:00+05:30",
+      "last_success": "2026-12-14T09:00+05:30",
+      "last_attempt": "2026-12-14T09:00+05:30",
       "stale_since": null,
       "listing_total": 109,
       "last_discovery_attempt": null,
       "screened": {},
       "removal_hold": null,
       "pulls": [
-        {
-          "at": "2026-12-13T15:00+05:30",
-          "result": "accepted",
-          "published": 8,
-          "added": 0,
-          "removed": 0,
-          "took": 14
-        },
         {
           "at": "2026-12-13T18:00+05:30",
           "result": "accepted",
@@ -1254,15 +1246,23 @@
           "added": 0,
           "removed": 0,
           "took": 11
+        },
+        {
+          "at": "2026-12-14T09:00+05:30",
+          "result": "accepted",
+          "published": 7,
+          "added": 0,
+          "removed": 0,
+          "took": 11
         }
       ]
     },
     "IQVIA": {
-      "status": "stale",
-      "detail": "workday listing incomplete or unavailable",
-      "last_success": "2026-12-14T03:00+05:30",
-      "last_attempt": "2026-12-14T06:00+05:30",
-      "stale_since": "2026-12-14T06:00+05:30",
+      "status": "ok",
+      "detail": "listing 26 across 3 searches",
+      "last_success": "2026-12-14T09:00+05:30",
+      "last_attempt": "2026-12-14T09:00+05:30",
+      "stale_since": null,
       "listing_total": 26,
       "last_discovery_attempt": null,
       "screened": {
@@ -1276,6 +1276,7 @@
         "R1542770": "2026-11-02#02010816b36b",
         "R1544707": "2026-11-30#069190bd184f",
         "R1545735": "2026-11-24#fb59f07e768c",
+        "R1545911": "2026-12-14#a7549a43a0e6",
         "R1546267": "2026-11-26#f653118b042e",
         "R1547821": "2026-11-16#6676e83acf81",
         "R1548003": "2026-11-16#09b45d9f6caa",
@@ -1373,14 +1374,6 @@
       "removal_hold": null,
       "pulls": [
         {
-          "at": "2026-12-13T15:00+05:30",
-          "result": "accepted",
-          "published": 6,
-          "added": 0,
-          "removed": 0,
-          "took": 20
-        },
-        {
           "at": "2026-12-13T18:00+05:30",
           "result": "accepted",
           "published": 6,
@@ -1419,28 +1412,28 @@
           "added": 0,
           "removed": 0,
           "took": 7
+        },
+        {
+          "at": "2026-12-14T09:00+05:30",
+          "result": "accepted",
+          "published": 5,
+          "added": 0,
+          "removed": 0,
+          "took": 16
         }
       ]
     },
     "ZS": {
       "status": "ok",
       "detail": "listing 51",
-      "last_success": "2026-12-14T06:00+05:30",
-      "last_attempt": "2026-12-14T06:00+05:30",
+      "last_success": "2026-12-14T09:00+05:30",
+      "last_attempt": "2026-12-14T09:00+05:30",
       "stale_since": null,
       "listing_total": 51,
       "last_discovery_attempt": null,
       "screened": {},
       "removal_hold": null,
       "pulls": [
-        {
-          "at": "2026-12-13T15:00+05:30",
-          "result": "accepted",
-          "published": 1,
-          "added": 0,
-          "removed": 0,
-          "took": 36
-        },
         {
           "at": "2026-12-13T18:00+05:30",
           "result": "accepted",
@@ -1480,16 +1473,24 @@
           "added": 0,
           "removed": 0,
           "took": 34
+        },
+        {
+          "at": "2026-12-14T09:00+05:30",
+          "result": "accepted",
+          "published": 1,
+          "added": 0,
+          "removed": 0,
+          "took": 35
         }
       ]
     },
     "Accenture": {
       "status": "ok",
-      "detail": "listing 822",
-      "last_success": "2026-12-14T06:00+05:30",
-      "last_attempt": "2026-12-14T06:00+05:30",
+      "detail": "listing 861",
+      "last_success": "2026-12-14T09:00+05:30",
+      "last_attempt": "2026-12-14T09:00+05:30",
       "stale_since": null,
-      "listing_total": 822,
+      "listing_total": 861,
       "last_discovery_attempt": null,
       "screened": {
         "14066808": "2026-11-07#56bba38d1f52",
@@ -2227,14 +2228,6 @@
       "removal_hold": null,
       "pulls": [
         {
-          "at": "2026-12-13T15:00+05:30",
-          "result": "accepted",
-          "published": 346,
-          "added": 0,
-          "removed": 0,
-          "took": 16
-        },
-        {
           "at": "2026-12-13T18:00+05:30",
           "result": "accepted",
           "published": 346,
@@ -2273,15 +2266,23 @@
           "added": 0,
           "removed": 0,
           "took": 15
+        },
+        {
+          "at": "2026-12-14T09:00+05:30",
+          "result": "accepted",
+          "published": 403,
+          "added": 57,
+          "removed": 0,
+          "took": 15
         }
       ]
     },
     "Lilly": {
-      "status": "stale",
-      "detail": "workday listing incomplete or unavailable",
-      "last_success": "2026-12-14T03:00+05:30",
-      "last_attempt": "2026-12-14T06:00+05:30",
-      "stale_since": "2026-12-14T06:00+05:30",
+      "status": "ok",
+      "detail": "listing 12",
+      "last_success": "2026-12-14T09:00+05:30",
+      "last_attempt": "2026-12-14T09:00+05:30",
+      "stale_since": null,
       "listing_total": 12,
       "last_discovery_attempt": null,
       "screened": {
@@ -2335,14 +2336,6 @@
       "removal_hold": null,
       "pulls": [
         {
-          "at": "2026-12-13T15:00+05:30",
-          "result": "accepted",
-          "published": 1,
-          "added": 0,
-          "removed": 0,
-          "took": 7
-        },
-        {
           "at": "2026-12-13T18:00+05:30",
           "result": "accepted",
           "published": 1,
@@ -2381,16 +2374,24 @@
           "added": 0,
           "removed": 0,
           "took": 8
+        },
+        {
+          "at": "2026-12-14T09:00+05:30",
+          "result": "accepted",
+          "published": 1,
+          "added": 0,
+          "removed": 0,
+          "took": 7
         }
       ]
     },
     "AstraZeneca": {
       "status": "ok",
-      "detail": "listing 19",
-      "last_success": "2026-12-14T06:00+05:30",
-      "last_attempt": "2026-12-14T06:00+05:30",
+      "detail": "listing 15",
+      "last_success": "2026-12-14T09:00+05:30",
+      "last_attempt": "2026-12-14T09:00+05:30",
       "stale_since": null,
-      "listing_total": 19,
+      "listing_total": 15,
       "last_discovery_attempt": null,
       "screened": {
         "100375885808": "2026-11-02#b672030c94ab",
@@ -2514,14 +2515,6 @@
       "removal_hold": null,
       "pulls": [
         {
-          "at": "2026-12-13T15:00+05:30",
-          "result": "accepted",
-          "published": 0,
-          "added": 0,
-          "removed": 0,
-          "took": 3
-        },
-        {
           "at": "2026-12-13T18:00+05:30",
           "result": "accepted",
           "published": 0,
@@ -2560,15 +2553,23 @@
           "added": 0,
           "removed": 0,
           "took": 3
+        },
+        {
+          "at": "2026-12-14T09:00+05:30",
+          "result": "accepted",
+          "published": 0,
+          "added": 0,
+          "removed": 0,
+          "took": 1
         }
       ]
     },
     "Shell": {
-      "status": "stale",
-      "detail": "workday listing incomplete or unavailable",
-      "last_success": "2026-12-14T03:00+05:30",
-      "last_attempt": "2026-12-14T06:00+05:30",
-      "stale_since": "2026-12-14T06:00+05:30",
+      "status": "ok",
+      "detail": "listing 125",
+      "last_success": "2026-12-14T09:00+05:30",
+      "last_attempt": "2026-12-14T09:00+05:30",
+      "stale_since": null,
       "listing_total": 125,
       "last_discovery_attempt": null,
       "screened": {
@@ -2618,14 +2619,6 @@
       "removal_hold": null,
       "pulls": [
         {
-          "at": "2026-12-13T15:00+05:30",
-          "result": "held",
-          "published": 1,
-          "added": 0,
-          "removed": 0,
-          "took": 14
-        },
-        {
           "at": "2026-12-13T18:00+05:30",
           "result": "held",
           "published": 1,
@@ -2664,15 +2657,23 @@
           "added": 0,
           "removed": 0,
           "took": 16
+        },
+        {
+          "at": "2026-12-14T09:00+05:30",
+          "result": "accepted",
+          "published": 0,
+          "added": 0,
+          "removed": 0,
+          "took": 17
         }
       ]
     },
     "GE Aerospace": {
-      "status": "stale",
-      "detail": "workday listing incomplete or unavailable",
-      "last_success": "2026-12-14T03:00+05:30",
-      "last_attempt": "2026-12-14T06:00+05:30",
-      "stale_since": "2026-12-14T06:00+05:30",
+      "status": "ok",
+      "detail": "listing 4",
+      "last_success": "2026-12-14T09:00+05:30",
+      "last_attempt": "2026-12-14T09:00+05:30",
+      "stale_since": null,
       "listing_total": 4,
       "last_discovery_attempt": null,
       "screened": {
@@ -2695,14 +2696,6 @@
       },
       "removal_hold": null,
       "pulls": [
-        {
-          "at": "2026-12-13T15:00+05:30",
-          "result": "held",
-          "published": 0,
-          "added": 0,
-          "removed": 0,
-          "took": 12
-        },
         {
           "at": "2026-12-13T18:00+05:30",
           "result": "accepted",
@@ -2742,15 +2735,23 @@
           "added": 0,
           "removed": 0,
           "took": 7
+        },
+        {
+          "at": "2026-12-14T09:00+05:30",
+          "result": "accepted",
+          "published": 0,
+          "added": 0,
+          "removed": 0,
+          "took": 4
         }
       ]
     },
     "Fractal": {
-      "status": "stale",
-      "detail": "workday listing incomplete or unavailable",
-      "last_success": "2026-12-14T03:00+05:30",
-      "last_attempt": "2026-12-14T06:00+05:30",
-      "stale_since": "2026-12-14T06:00+05:30",
+      "status": "ok",
+      "detail": "listing 68",
+      "last_success": "2026-12-14T09:00+05:30",
+      "last_attempt": "2026-12-14T09:00+05:30",
+      "stale_since": null,
       "listing_total": 68,
       "last_discovery_attempt": null,
       "screened": {
@@ -2797,14 +2798,6 @@
       "removal_hold": null,
       "pulls": [
         {
-          "at": "2026-12-13T15:00+05:30",
-          "result": "held",
-          "published": 0,
-          "added": 0,
-          "removed": 0,
-          "took": 15
-        },
-        {
           "at": "2026-12-13T18:00+05:30",
           "result": "held",
           "published": 0,
@@ -2843,14 +2836,22 @@
           "added": 0,
           "removed": 0,
           "took": 8
+        },
+        {
+          "at": "2026-12-14T09:00+05:30",
+          "result": "accepted",
+          "published": 0,
+          "added": 0,
+          "removed": 0,
+          "took": 10
         }
       ]
     },
     "D. E. Shaw India": {
       "status": "ok",
       "detail": "catalogue 73",
-      "last_success": "2026-12-14T06:00+05:30",
-      "last_attempt": "2026-12-14T06:00+05:30",
+      "last_success": "2026-12-14T09:00+05:30",
+      "last_attempt": "2026-12-14T09:00+05:30",
       "stale_since": null,
       "listing_total": 73,
       "last_discovery_attempt": null,
@@ -2941,14 +2942,6 @@
       "removal_hold": null,
       "pulls": [
         {
-          "at": "2026-12-13T15:00+05:30",
-          "result": "accepted",
-          "published": 0,
-          "added": 0,
-          "removed": 0,
-          "took": 3
-        },
-        {
           "at": "2026-12-13T18:00+05:30",
           "result": "accepted",
           "published": 0,
@@ -2987,14 +2980,22 @@
           "added": 0,
           "removed": 0,
           "took": 3
+        },
+        {
+          "at": "2026-12-14T09:00+05:30",
+          "result": "accepted",
+          "published": 0,
+          "added": 0,
+          "removed": 0,
+          "took": 3
         }
       ]
     },
     "Honeywell": {
       "status": "ok",
       "detail": "listing 84",
-      "last_success": "2026-12-14T06:00+05:30",
-      "last_attempt": "2026-12-14T06:00+05:30",
+      "last_success": "2026-12-14T09:00+05:30",
+      "last_attempt": "2026-12-14T09:00+05:30",
       "stale_since": null,
       "listing_total": 84,
       "last_discovery_attempt": null,
@@ -3132,14 +3133,6 @@
       "removal_hold": null,
       "pulls": [
         {
-          "at": "2026-12-13T15:00+05:30",
-          "result": "accepted",
-          "published": 9,
-          "added": 0,
-          "removed": 0,
-          "took": 23
-        },
-        {
           "at": "2026-12-13T18:00+05:30",
           "result": "accepted",
           "published": 9,
@@ -3178,28 +3171,28 @@
           "added": 0,
           "removed": 0,
           "took": 22
+        },
+        {
+          "at": "2026-12-14T09:00+05:30",
+          "result": "accepted",
+          "published": 9,
+          "added": 0,
+          "removed": 0,
+          "took": 22
         }
       ]
     },
     "AMD": {
       "status": "ok",
       "detail": "listing 141",
-      "last_success": "2026-12-14T06:00+05:30",
-      "last_attempt": "2026-12-14T06:00+05:30",
+      "last_success": "2026-12-14T09:00+05:30",
+      "last_attempt": "2026-12-14T09:00+05:30",
       "stale_since": null,
       "listing_total": 141,
       "last_discovery_attempt": null,
       "screened": {},
       "removal_hold": null,
       "pulls": [
-        {
-          "at": "2026-12-13T15:00+05:30",
-          "result": "accepted",
-          "published": 8,
-          "added": 0,
-          "removed": 0,
-          "took": 93
-        },
         {
           "at": "2026-12-13T18:00+05:30",
           "result": "accepted",
@@ -3239,15 +3232,23 @@
           "added": 0,
           "removed": 0,
           "took": 89
+        },
+        {
+          "at": "2026-12-14T09:00+05:30",
+          "result": "accepted",
+          "published": 8,
+          "added": 0,
+          "removed": 0,
+          "took": 95
         }
       ]
     },
     "Qualcomm": {
-      "status": "stale",
-      "detail": "partial pagination",
-      "last_success": "2026-12-14T03:00+05:30",
-      "last_attempt": "2026-12-14T06:00+05:30",
-      "stale_since": "2026-12-14T06:00+05:30",
+      "status": "ok",
+      "detail": "listing 369",
+      "last_success": "2026-12-14T09:00+05:30",
+      "last_attempt": "2026-12-14T09:00+05:30",
+      "stale_since": null,
       "listing_total": 369,
       "last_discovery_attempt": null,
       "screened": {
@@ -3549,14 +3550,6 @@
       "removal_hold": null,
       "pulls": [
         {
-          "at": "2026-12-13T15:00+05:30",
-          "result": "accepted",
-          "published": 29,
-          "added": 0,
-          "removed": 0,
-          "took": 64
-        },
-        {
           "at": "2026-12-13T18:00+05:30",
           "result": "accepted",
           "published": 29,
@@ -3595,14 +3588,22 @@
           "added": 0,
           "removed": 0,
           "took": 10
+        },
+        {
+          "at": "2026-12-14T09:00+05:30",
+          "result": "accepted",
+          "published": 28,
+          "added": 0,
+          "removed": 0,
+          "took": 67
         }
       ]
     },
     "Deloitte": {
       "status": "ok",
       "detail": "listing 893 across 3 searches",
-      "last_success": "2026-12-14T06:00+05:30",
-      "last_attempt": "2026-12-14T06:00+05:30",
+      "last_success": "2026-12-14T09:00+05:30",
+      "last_attempt": "2026-12-14T09:00+05:30",
       "stale_since": null,
       "listing_total": 893,
       "last_discovery_attempt": null,
@@ -5020,14 +5021,6 @@
       "removal_hold": null,
       "pulls": [
         {
-          "at": "2026-12-13T15:00+05:30",
-          "result": "accepted",
-          "published": 77,
-          "added": 0,
-          "removed": 0,
-          "took": 88
-        },
-        {
           "at": "2026-12-13T18:00+05:30",
           "result": "accepted",
           "published": 77,
@@ -5066,14 +5059,22 @@
           "added": 0,
           "removed": 0,
           "took": 97
+        },
+        {
+          "at": "2026-12-14T09:00+05:30",
+          "result": "accepted",
+          "published": 75,
+          "added": 0,
+          "removed": 0,
+          "took": 97
         }
       ]
     },
     "EY": {
       "status": "ok",
       "detail": "listing 1248 across 3 searches",
-      "last_success": "2026-12-14T06:00+05:30",
-      "last_attempt": "2026-12-14T06:00+05:30",
+      "last_success": "2026-12-14T09:00+05:30",
+      "last_attempt": "2026-12-14T09:00+05:30",
       "stale_since": null,
       "listing_total": 1248,
       "last_discovery_attempt": null,
@@ -7173,14 +7174,6 @@
       "removal_hold": null,
       "pulls": [
         {
-          "at": "2026-12-13T15:00+05:30",
-          "result": "accepted",
-          "published": 96,
-          "added": 1,
-          "removed": 0,
-          "took": 135
-        },
-        {
           "at": "2026-12-13T18:00+05:30",
           "result": "accepted",
           "published": 96,
@@ -7219,16 +7212,24 @@
           "added": 0,
           "removed": 0,
           "took": 107
+        },
+        {
+          "at": "2026-12-14T09:00+05:30",
+          "result": "accepted",
+          "published": 95,
+          "added": 0,
+          "removed": 0,
+          "took": 106
         }
       ]
     },
     "Amazon": {
       "status": "ok",
-      "detail": "listing 997 across 2 searches",
-      "last_success": "2026-12-14T06:00+05:30",
-      "last_attempt": "2026-12-14T06:00+05:30",
+      "detail": "listing 998 across 2 searches",
+      "last_success": "2026-12-14T09:00+05:30",
+      "last_attempt": "2026-12-14T09:00+05:30",
       "stale_since": null,
-      "listing_total": 997,
+      "listing_total": 998,
       "last_discovery_attempt": null,
       "screened": {
         "10576634": "2026-11-12#59f4bdd8a714",
@@ -7802,14 +7803,6 @@
       "removal_hold": null,
       "pulls": [
         {
-          "at": "2026-12-13T15:00+05:30",
-          "result": "accepted",
-          "published": 133,
-          "added": 1,
-          "removed": 0,
-          "took": 25
-        },
-        {
           "at": "2026-12-13T18:00+05:30",
           "result": "accepted",
           "published": 133,
@@ -7848,14 +7841,22 @@
           "added": 0,
           "removed": 0,
           "took": 19
+        },
+        {
+          "at": "2026-12-14T09:00+05:30",
+          "result": "accepted",
+          "published": 129,
+          "added": 0,
+          "removed": 0,
+          "took": 20
         }
       ]
     },
     "Tesco": {
       "status": "ok",
       "detail": "listing 46",
-      "last_success": "2026-12-14T06:00+05:30",
-      "last_attempt": "2026-12-14T06:00+05:30",
+      "last_success": "2026-12-14T09:00+05:30",
+      "last_attempt": "2026-12-14T09:00+05:30",
       "stale_since": null,
       "listing_total": 46,
       "last_discovery_attempt": null,
@@ -7951,14 +7952,6 @@
       "removal_hold": null,
       "pulls": [
         {
-          "at": "2026-12-13T15:00+05:30",
-          "result": "accepted",
-          "published": 13,
-          "added": 0,
-          "removed": 0,
-          "took": 20
-        },
-        {
           "at": "2026-12-13T18:00+05:30",
           "result": "accepted",
           "published": 13,
@@ -7997,14 +7990,22 @@
           "added": 0,
           "removed": 0,
           "took": 19
+        },
+        {
+          "at": "2026-12-14T09:00+05:30",
+          "result": "accepted",
+          "published": 13,
+          "added": 0,
+          "removed": 0,
+          "took": 19
         }
       ]
     },
     "Novotech": {
       "status": "ok",
       "detail": "listing 21",
-      "last_success": "2026-12-14T06:00+05:30",
-      "last_attempt": "2026-12-14T06:00+05:30",
+      "last_success": "2026-12-14T09:00+05:30",
+      "last_attempt": "2026-12-14T09:00+05:30",
       "stale_since": null,
       "listing_total": 21,
       "last_discovery_attempt": null,
@@ -8024,14 +8025,6 @@
       "removal_hold": null,
       "pulls": [
         {
-          "at": "2026-12-13T15:00+05:30",
-          "result": "accepted",
-          "published": 8,
-          "added": 0,
-          "removed": 0,
-          "took": 18
-        },
-        {
           "at": "2026-12-13T18:00+05:30",
           "result": "accepted",
           "published": 8,
@@ -8070,15 +8063,23 @@
           "added": 0,
           "removed": 0,
           "took": 17
+        },
+        {
+          "at": "2026-12-14T09:00+05:30",
+          "result": "accepted",
+          "published": 8,
+          "added": 0,
+          "removed": 0,
+          "took": 18
         }
       ]
     },
     "S&P Global": {
-      "status": "stale",
-      "detail": "workday listing incomplete or unavailable",
-      "last_success": "2026-12-14T03:00+05:30",
-      "last_attempt": "2026-12-14T06:00+05:30",
-      "stale_since": "2026-12-14T06:00+05:30",
+      "status": "ok",
+      "detail": "listing 13",
+      "last_success": "2026-12-14T09:00+05:30",
+      "last_attempt": "2026-12-14T09:00+05:30",
+      "stale_since": null,
       "listing_total": 13,
       "last_discovery_attempt": null,
       "screened": {
@@ -8097,14 +8098,6 @@
       },
       "removal_hold": null,
       "pulls": [
-        {
-          "at": "2026-12-13T15:00+05:30",
-          "result": "accepted",
-          "published": 0,
-          "added": 0,
-          "removed": 0,
-          "took": 2
-        },
         {
           "at": "2026-12-13T18:00+05:30",
           "result": "accepted",
@@ -8144,14 +8137,22 @@
           "added": 0,
           "removed": 0,
           "took": 7
+        },
+        {
+          "at": "2026-12-14T09:00+05:30",
+          "result": "accepted",
+          "published": 0,
+          "added": 0,
+          "removed": 0,
+          "took": 2
         }
       ]
     },
     "Emerson": {
       "status": "ok",
       "detail": "listing 15",
-      "last_success": "2026-12-14T06:00+05:30",
-      "last_attempt": "2026-12-14T06:00+05:30",
+      "last_success": "2026-12-14T09:00+05:30",
+      "last_attempt": "2026-12-14T09:00+05:30",
       "stale_since": null,
       "listing_total": 15,
       "last_discovery_attempt": null,
@@ -8173,14 +8174,6 @@
       },
       "removal_hold": null,
       "pulls": [
-        {
-          "at": "2026-12-13T15:00+05:30",
-          "result": "accepted",
-          "published": 0,
-          "added": 0,
-          "removed": 0,
-          "took": 4
-        },
         {
           "at": "2026-12-13T18:00+05:30",
           "result": "accepted",
@@ -8220,14 +8213,22 @@
           "added": 0,
           "removed": 0,
           "took": 4
+        },
+        {
+          "at": "2026-12-14T09:00+05:30",
+          "result": "accepted",
+          "published": 0,
+          "added": 0,
+          "removed": 0,
+          "took": 5
         }
       ]
     },
     "HSBC": {
       "status": "ok",
       "detail": "listing 21",
-      "last_success": "2026-12-14T06:00+05:30",
-      "last_attempt": "2026-12-14T06:00+05:30",
+      "last_success": "2026-12-14T09:00+05:30",
+      "last_attempt": "2026-12-14T09:00+05:30",
       "stale_since": null,
       "listing_total": 21,
       "last_discovery_attempt": null,
@@ -8348,14 +8349,6 @@
       "removal_hold": null,
       "pulls": [
         {
-          "at": "2026-12-13T15:00+05:30",
-          "result": "accepted",
-          "published": 29,
-          "added": 0,
-          "removed": 0,
-          "took": 44
-        },
-        {
           "at": "2026-12-13T18:00+05:30",
           "result": "accepted",
           "published": 29,
@@ -8389,6 +8382,14 @@
         },
         {
           "at": "2026-12-14T06:00+05:30",
+          "result": "accepted",
+          "published": 29,
+          "added": 0,
+          "removed": 0,
+          "took": 40
+        },
+        {
+          "at": "2026-12-14T09:00+05:30",
           "result": "accepted",
           "published": 29,
           "added": 0,
@@ -8987,6 +8988,21 @@
     },
     {
       "company": "Accenture",
+      "job_id": "AIOC-S01678796",
+      "title": "HR Service Delivery Associate",
+      "experience_text": "0-2 years",
+      "experience_band": "2",
+      "location": "Bengaluru",
+      "canonical_url": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01678796_en",
+      "posted_date": "2026-12-12",
+      "closing_date": null,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "liveness": "live",
+      "absent_runs": 0
+    },
+    {
+      "company": "Accenture",
       "job_id": "AIOC-S01678695",
       "title": "Learning Operations Associate",
       "experience_text": "0-2 years",
@@ -9023,6 +9039,846 @@
       "experience_band": "2",
       "location": "Bengaluru",
       "canonical_url": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01672805_en",
+      "posted_date": "2026-12-08",
+      "closing_date": null,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "liveness": "live",
+      "absent_runs": 0
+    },
+    {
+      "company": "Accenture",
+      "job_id": "AIOC-S01678888",
+      "title": "Inbound Sales Representative Associate - Voice",
+      "experience_text": "0-2 years",
+      "experience_band": "2",
+      "location": "Bengaluru",
+      "canonical_url": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01678888_en",
+      "posted_date": "2026-12-08",
+      "closing_date": null,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "liveness": "live",
+      "absent_runs": 0
+    },
+    {
+      "company": "Accenture",
+      "job_id": "AIOC-S01678887",
+      "title": "Inbound Sales Representative Associate - Voice",
+      "experience_text": "0-2 years",
+      "experience_band": "2",
+      "location": "Bengaluru",
+      "canonical_url": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01678887_en",
+      "posted_date": "2026-12-08",
+      "closing_date": null,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "liveness": "live",
+      "absent_runs": 0
+    },
+    {
+      "company": "Accenture",
+      "job_id": "AIOC-S01678886",
+      "title": "Inbound Sales Representative Associate - Voice",
+      "experience_text": "0-2 years",
+      "experience_band": "2",
+      "location": "Bengaluru",
+      "canonical_url": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01678886_en",
+      "posted_date": "2026-12-08",
+      "closing_date": null,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "liveness": "live",
+      "absent_runs": 0
+    },
+    {
+      "company": "Accenture",
+      "job_id": "AIOC-S01678885",
+      "title": "Inbound Sales Representative Associate - Voice",
+      "experience_text": "0-2 years",
+      "experience_band": "2",
+      "location": "Bengaluru",
+      "canonical_url": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01678885_en",
+      "posted_date": "2026-12-08",
+      "closing_date": null,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "liveness": "live",
+      "absent_runs": 0
+    },
+    {
+      "company": "Accenture",
+      "job_id": "AIOC-S01678884",
+      "title": "Inbound Sales Representative Associate - Voice",
+      "experience_text": "0-2 years",
+      "experience_band": "2",
+      "location": "Bengaluru",
+      "canonical_url": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01678884_en",
+      "posted_date": "2026-12-08",
+      "closing_date": null,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "liveness": "live",
+      "absent_runs": 0
+    },
+    {
+      "company": "Accenture",
+      "job_id": "AIOC-S01678883",
+      "title": "Inbound Sales Representative Associate - Voice",
+      "experience_text": "0-2 years",
+      "experience_band": "2",
+      "location": "Bengaluru",
+      "canonical_url": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01678883_en",
+      "posted_date": "2026-12-08",
+      "closing_date": null,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "liveness": "live",
+      "absent_runs": 0
+    },
+    {
+      "company": "Accenture",
+      "job_id": "AIOC-S01678882",
+      "title": "Inbound Sales Representative Associate - Voice",
+      "experience_text": "0-2 years",
+      "experience_band": "2",
+      "location": "Bengaluru",
+      "canonical_url": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01678882_en",
+      "posted_date": "2026-12-08",
+      "closing_date": null,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "liveness": "live",
+      "absent_runs": 0
+    },
+    {
+      "company": "Accenture",
+      "job_id": "AIOC-S01678881",
+      "title": "Inbound Sales Representative Associate - Voice",
+      "experience_text": "0-2 years",
+      "experience_band": "2",
+      "location": "Bengaluru",
+      "canonical_url": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01678881_en",
+      "posted_date": "2026-12-08",
+      "closing_date": null,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "liveness": "live",
+      "absent_runs": 0
+    },
+    {
+      "company": "Accenture",
+      "job_id": "AIOC-S01678880",
+      "title": "Inbound Sales Representative Associate - Voice",
+      "experience_text": "0-2 years",
+      "experience_band": "2",
+      "location": "Bengaluru",
+      "canonical_url": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01678880_en",
+      "posted_date": "2026-12-08",
+      "closing_date": null,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "liveness": "live",
+      "absent_runs": 0
+    },
+    {
+      "company": "Accenture",
+      "job_id": "AIOC-S01678879",
+      "title": "Inbound Sales Representative Associate - Voice",
+      "experience_text": "0-2 years",
+      "experience_band": "2",
+      "location": "Bengaluru",
+      "canonical_url": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01678879_en",
+      "posted_date": "2026-12-08",
+      "closing_date": null,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "liveness": "live",
+      "absent_runs": 0
+    },
+    {
+      "company": "Accenture",
+      "job_id": "AIOC-S01678878",
+      "title": "Inbound Sales Representative Associate - Voice",
+      "experience_text": "0-2 years",
+      "experience_band": "2",
+      "location": "Bengaluru",
+      "canonical_url": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01678878_en",
+      "posted_date": "2026-12-08",
+      "closing_date": null,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "liveness": "live",
+      "absent_runs": 0
+    },
+    {
+      "company": "Accenture",
+      "job_id": "AIOC-S01678877",
+      "title": "Inbound Sales Representative Associate - Voice",
+      "experience_text": "0-2 years",
+      "experience_band": "2",
+      "location": "Bengaluru",
+      "canonical_url": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01678877_en",
+      "posted_date": "2026-12-08",
+      "closing_date": null,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "liveness": "live",
+      "absent_runs": 0
+    },
+    {
+      "company": "Accenture",
+      "job_id": "AIOC-S01678876",
+      "title": "Inbound Sales Representative Associate - Voice",
+      "experience_text": "0-2 years",
+      "experience_band": "2",
+      "location": "Bengaluru",
+      "canonical_url": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01678876_en",
+      "posted_date": "2026-12-08",
+      "closing_date": null,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "liveness": "live",
+      "absent_runs": 0
+    },
+    {
+      "company": "Accenture",
+      "job_id": "AIOC-S01678875",
+      "title": "Inbound Sales Representative Associate - Voice",
+      "experience_text": "0-2 years",
+      "experience_band": "2",
+      "location": "Bengaluru",
+      "canonical_url": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01678875_en",
+      "posted_date": "2026-12-08",
+      "closing_date": null,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "liveness": "live",
+      "absent_runs": 0
+    },
+    {
+      "company": "Accenture",
+      "job_id": "AIOC-S01678874",
+      "title": "Inbound Sales Representative Associate - Voice",
+      "experience_text": "0-2 years",
+      "experience_band": "2",
+      "location": "Bengaluru",
+      "canonical_url": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01678874_en",
+      "posted_date": "2026-12-08",
+      "closing_date": null,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "liveness": "live",
+      "absent_runs": 0
+    },
+    {
+      "company": "Accenture",
+      "job_id": "AIOC-S01678873",
+      "title": "Inbound Sales Representative Associate - Voice",
+      "experience_text": "0-2 years",
+      "experience_band": "2",
+      "location": "Bengaluru",
+      "canonical_url": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01678873_en",
+      "posted_date": "2026-12-08",
+      "closing_date": null,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "liveness": "live",
+      "absent_runs": 0
+    },
+    {
+      "company": "Accenture",
+      "job_id": "AIOC-S01678872",
+      "title": "Inbound Sales Representative Associate - Voice",
+      "experience_text": "0-2 years",
+      "experience_band": "2",
+      "location": "Bengaluru",
+      "canonical_url": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01678872_en",
+      "posted_date": "2026-12-08",
+      "closing_date": null,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "liveness": "live",
+      "absent_runs": 0
+    },
+    {
+      "company": "Accenture",
+      "job_id": "AIOC-S01678871",
+      "title": "Inbound Sales Representative Associate - Voice",
+      "experience_text": "0-2 years",
+      "experience_band": "2",
+      "location": "Bengaluru",
+      "canonical_url": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01678871_en",
+      "posted_date": "2026-12-08",
+      "closing_date": null,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "liveness": "live",
+      "absent_runs": 0
+    },
+    {
+      "company": "Accenture",
+      "job_id": "AIOC-S01678870",
+      "title": "Inbound Sales Representative Associate - Voice",
+      "experience_text": "0-2 years",
+      "experience_band": "2",
+      "location": "Bengaluru",
+      "canonical_url": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01678870_en",
+      "posted_date": "2026-12-08",
+      "closing_date": null,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "liveness": "live",
+      "absent_runs": 0
+    },
+    {
+      "company": "Accenture",
+      "job_id": "AIOC-S01678868",
+      "title": "Inbound Sales Representative Associate - Voice",
+      "experience_text": "0-2 years",
+      "experience_band": "2",
+      "location": "Bengaluru",
+      "canonical_url": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01678868_en",
+      "posted_date": "2026-12-08",
+      "closing_date": null,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "liveness": "live",
+      "absent_runs": 0
+    },
+    {
+      "company": "Accenture",
+      "job_id": "AIOC-S01678866",
+      "title": "Inbound Sales Representative Associate - Voice",
+      "experience_text": "0-2 years",
+      "experience_band": "2",
+      "location": "Bengaluru",
+      "canonical_url": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01678866_en",
+      "posted_date": "2026-12-08",
+      "closing_date": null,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "liveness": "live",
+      "absent_runs": 0
+    },
+    {
+      "company": "Accenture",
+      "job_id": "AIOC-S01678865",
+      "title": "Inbound Sales Representative Associate - Voice",
+      "experience_text": "0-2 years",
+      "experience_band": "2",
+      "location": "Bengaluru",
+      "canonical_url": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01678865_en",
+      "posted_date": "2026-12-08",
+      "closing_date": null,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "liveness": "live",
+      "absent_runs": 0
+    },
+    {
+      "company": "Accenture",
+      "job_id": "AIOC-S01678864",
+      "title": "Inbound Sales Representative Associate - Voice",
+      "experience_text": "0-2 years",
+      "experience_band": "2",
+      "location": "Bengaluru",
+      "canonical_url": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01678864_en",
+      "posted_date": "2026-12-08",
+      "closing_date": null,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "liveness": "live",
+      "absent_runs": 0
+    },
+    {
+      "company": "Accenture",
+      "job_id": "AIOC-S01678859",
+      "title": "Inbound Sales Representative Associate - Voice",
+      "experience_text": "0-2 years",
+      "experience_band": "2",
+      "location": "Bengaluru",
+      "canonical_url": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01678859_en",
+      "posted_date": "2026-12-08",
+      "closing_date": null,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "liveness": "live",
+      "absent_runs": 0
+    },
+    {
+      "company": "Accenture",
+      "job_id": "AIOC-S01678855",
+      "title": "Inbound Sales Representative Associate - Voice",
+      "experience_text": "0-2 years",
+      "experience_band": "2",
+      "location": "Bengaluru",
+      "canonical_url": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01678855_en",
+      "posted_date": "2026-12-08",
+      "closing_date": null,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "liveness": "live",
+      "absent_runs": 0
+    },
+    {
+      "company": "Accenture",
+      "job_id": "AIOC-S01678853",
+      "title": "Procure to Pay Operations New Associate",
+      "experience_text": "0-2 years",
+      "experience_band": "2",
+      "location": "Bengaluru",
+      "canonical_url": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01678853_en",
+      "posted_date": "2026-12-08",
+      "closing_date": null,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "liveness": "live",
+      "absent_runs": 0
+    },
+    {
+      "company": "Accenture",
+      "job_id": "AIOC-S01678852",
+      "title": "Inbound Sales Representative Associate - Voice",
+      "experience_text": "0-2 years",
+      "experience_band": "2",
+      "location": "Bengaluru",
+      "canonical_url": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01678852_en",
+      "posted_date": "2026-12-08",
+      "closing_date": null,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "liveness": "live",
+      "absent_runs": 0
+    },
+    {
+      "company": "Accenture",
+      "job_id": "AIOC-S01678851",
+      "title": "Record to Report Ops Associate",
+      "experience_text": "0-2 years",
+      "experience_band": "2",
+      "location": "Bengaluru",
+      "canonical_url": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01678851_en",
+      "posted_date": "2026-12-08",
+      "closing_date": null,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "liveness": "live",
+      "absent_runs": 0
+    },
+    {
+      "company": "Accenture",
+      "job_id": "AIOC-S01678850",
+      "title": "Record to Report Ops Associate",
+      "experience_text": "0-2 years",
+      "experience_band": "2",
+      "location": "Bengaluru",
+      "canonical_url": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01678850_en",
+      "posted_date": "2026-12-08",
+      "closing_date": null,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "liveness": "live",
+      "absent_runs": 0
+    },
+    {
+      "company": "Accenture",
+      "job_id": "AIOC-S01678849",
+      "title": "Record to Report Ops Associate",
+      "experience_text": "0-2 years",
+      "experience_band": "2",
+      "location": "Bengaluru",
+      "canonical_url": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01678849_en",
+      "posted_date": "2026-12-08",
+      "closing_date": null,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "liveness": "live",
+      "absent_runs": 0
+    },
+    {
+      "company": "Accenture",
+      "job_id": "AIOC-S01678848",
+      "title": "Record to Report Ops Associate",
+      "experience_text": "0-2 years",
+      "experience_band": "2",
+      "location": "Bengaluru",
+      "canonical_url": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01678848_en",
+      "posted_date": "2026-12-08",
+      "closing_date": null,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "liveness": "live",
+      "absent_runs": 0
+    },
+    {
+      "company": "Accenture",
+      "job_id": "AIOC-S01678847",
+      "title": "Record to Report Ops Associate",
+      "experience_text": "0-2 years",
+      "experience_band": "2",
+      "location": "Bengaluru",
+      "canonical_url": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01678847_en",
+      "posted_date": "2026-12-08",
+      "closing_date": null,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "liveness": "live",
+      "absent_runs": 0
+    },
+    {
+      "company": "Accenture",
+      "job_id": "AIOC-S01678846",
+      "title": "Inbound Sales Representative Associate - Voice",
+      "experience_text": "0-2 years",
+      "experience_band": "2",
+      "location": "Bengaluru",
+      "canonical_url": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01678846_en",
+      "posted_date": "2026-12-08",
+      "closing_date": null,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "liveness": "live",
+      "absent_runs": 0
+    },
+    {
+      "company": "Accenture",
+      "job_id": "AIOC-S01678844",
+      "title": "Inbound Sales Representative Associate - Voice",
+      "experience_text": "0-2 years",
+      "experience_band": "2",
+      "location": "Bengaluru",
+      "canonical_url": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01678844_en",
+      "posted_date": "2026-12-08",
+      "closing_date": null,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "liveness": "live",
+      "absent_runs": 0
+    },
+    {
+      "company": "Accenture",
+      "job_id": "AIOC-S01678843",
+      "title": "Inbound Sales Representative Associate - Voice",
+      "experience_text": "0-2 years",
+      "experience_band": "2",
+      "location": "Bengaluru",
+      "canonical_url": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01678843_en",
+      "posted_date": "2026-12-08",
+      "closing_date": null,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "liveness": "live",
+      "absent_runs": 0
+    },
+    {
+      "company": "Accenture",
+      "job_id": "AIOC-S01678842",
+      "title": "Inbound Sales Representative Associate - Voice",
+      "experience_text": "0-2 years",
+      "experience_band": "2",
+      "location": "Bengaluru",
+      "canonical_url": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01678842_en",
+      "posted_date": "2026-12-08",
+      "closing_date": null,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "liveness": "live",
+      "absent_runs": 0
+    },
+    {
+      "company": "Accenture",
+      "job_id": "AIOC-S01678841",
+      "title": "Inbound Sales Representative Associate - Voice",
+      "experience_text": "0-2 years",
+      "experience_band": "2",
+      "location": "Bengaluru",
+      "canonical_url": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01678841_en",
+      "posted_date": "2026-12-08",
+      "closing_date": null,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "liveness": "live",
+      "absent_runs": 0
+    },
+    {
+      "company": "Accenture",
+      "job_id": "AIOC-S01678840",
+      "title": "Inbound Sales Representative Associate - Voice",
+      "experience_text": "0-2 years",
+      "experience_band": "2",
+      "location": "Bengaluru",
+      "canonical_url": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01678840_en",
+      "posted_date": "2026-12-08",
+      "closing_date": null,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "liveness": "live",
+      "absent_runs": 0
+    },
+    {
+      "company": "Accenture",
+      "job_id": "AIOC-S01678837",
+      "title": "Inbound Sales Representative Associate - Voice",
+      "experience_text": "0-2 years",
+      "experience_band": "2",
+      "location": "Bengaluru",
+      "canonical_url": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01678837_en",
+      "posted_date": "2026-12-08",
+      "closing_date": null,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "liveness": "live",
+      "absent_runs": 0
+    },
+    {
+      "company": "Accenture",
+      "job_id": "AIOC-S01678832",
+      "title": "Inbound Sales Representative Associate - Voice",
+      "experience_text": "0-2 years",
+      "experience_band": "2",
+      "location": "Bengaluru",
+      "canonical_url": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01678832_en",
+      "posted_date": "2026-12-08",
+      "closing_date": null,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "liveness": "live",
+      "absent_runs": 0
+    },
+    {
+      "company": "Accenture",
+      "job_id": "AIOC-S01678831",
+      "title": "Inbound Sales Representative Associate - Voice",
+      "experience_text": "0-2 years",
+      "experience_band": "2",
+      "location": "Bengaluru",
+      "canonical_url": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01678831_en",
+      "posted_date": "2026-12-08",
+      "closing_date": null,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "liveness": "live",
+      "absent_runs": 0
+    },
+    {
+      "company": "Accenture",
+      "job_id": "AIOC-S01678829",
+      "title": "Inbound Sales Representative Associate - Voice",
+      "experience_text": "0-2 years",
+      "experience_band": "2",
+      "location": "Bengaluru",
+      "canonical_url": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01678829_en",
+      "posted_date": "2026-12-08",
+      "closing_date": null,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "liveness": "live",
+      "absent_runs": 0
+    },
+    {
+      "company": "Accenture",
+      "job_id": "AIOC-S01678827",
+      "title": "Inbound Sales Representative Associate - Voice",
+      "experience_text": "0-2 years",
+      "experience_band": "2",
+      "location": "Bengaluru",
+      "canonical_url": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01678827_en",
+      "posted_date": "2026-12-08",
+      "closing_date": null,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "liveness": "live",
+      "absent_runs": 0
+    },
+    {
+      "company": "Accenture",
+      "job_id": "AIOC-S01678826",
+      "title": "Inbound Sales Representative Associate - Voice",
+      "experience_text": "0-2 years",
+      "experience_band": "2",
+      "location": "Bengaluru",
+      "canonical_url": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01678826_en",
+      "posted_date": "2026-12-08",
+      "closing_date": null,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "liveness": "live",
+      "absent_runs": 0
+    },
+    {
+      "company": "Accenture",
+      "job_id": "AIOC-S01678825",
+      "title": "Inbound Sales Representative Associate - Voice",
+      "experience_text": "0-2 years",
+      "experience_band": "2",
+      "location": "Bengaluru",
+      "canonical_url": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01678825_en",
+      "posted_date": "2026-12-08",
+      "closing_date": null,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "liveness": "live",
+      "absent_runs": 0
+    },
+    {
+      "company": "Accenture",
+      "job_id": "AIOC-S01678824",
+      "title": "Inbound Sales Representative Associate - Voice",
+      "experience_text": "0-2 years",
+      "experience_band": "2",
+      "location": "Bengaluru",
+      "canonical_url": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01678824_en",
+      "posted_date": "2026-12-08",
+      "closing_date": null,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "liveness": "live",
+      "absent_runs": 0
+    },
+    {
+      "company": "Accenture",
+      "job_id": "AIOC-S01678823",
+      "title": "Inbound Sales Representative Associate - Voice",
+      "experience_text": "0-2 years",
+      "experience_band": "2",
+      "location": "Bengaluru",
+      "canonical_url": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01678823_en",
+      "posted_date": "2026-12-08",
+      "closing_date": null,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "liveness": "live",
+      "absent_runs": 0
+    },
+    {
+      "company": "Accenture",
+      "job_id": "AIOC-S01678822",
+      "title": "Inbound Sales Representative Associate - Voice",
+      "experience_text": "0-2 years",
+      "experience_band": "2",
+      "location": "Bengaluru",
+      "canonical_url": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01678822_en",
+      "posted_date": "2026-12-08",
+      "closing_date": null,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "liveness": "live",
+      "absent_runs": 0
+    },
+    {
+      "company": "Accenture",
+      "job_id": "AIOC-S01678821",
+      "title": "Inbound Sales Representative Associate - Voice",
+      "experience_text": "0-2 years",
+      "experience_band": "2",
+      "location": "Bengaluru",
+      "canonical_url": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01678821_en",
+      "posted_date": "2026-12-08",
+      "closing_date": null,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "liveness": "live",
+      "absent_runs": 0
+    },
+    {
+      "company": "Accenture",
+      "job_id": "AIOC-S01678820",
+      "title": "Inbound Sales Representative Associate - Voice",
+      "experience_text": "0-2 years",
+      "experience_band": "2",
+      "location": "Bengaluru",
+      "canonical_url": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01678820_en",
+      "posted_date": "2026-12-08",
+      "closing_date": null,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "liveness": "live",
+      "absent_runs": 0
+    },
+    {
+      "company": "Accenture",
+      "job_id": "AIOC-S01678819",
+      "title": "Inbound Sales Representative Associate - Voice",
+      "experience_text": "0-2 years",
+      "experience_band": "2",
+      "location": "Bengaluru",
+      "canonical_url": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01678819_en",
+      "posted_date": "2026-12-08",
+      "closing_date": null,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "liveness": "live",
+      "absent_runs": 0
+    },
+    {
+      "company": "Accenture",
+      "job_id": "AIOC-S01678818",
+      "title": "Inbound Sales Representative Associate - Voice",
+      "experience_text": "0-2 years",
+      "experience_band": "2",
+      "location": "Bengaluru",
+      "canonical_url": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01678818_en",
+      "posted_date": "2026-12-08",
+      "closing_date": null,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "liveness": "live",
+      "absent_runs": 0
+    },
+    {
+      "company": "Accenture",
+      "job_id": "AIOC-S01678817",
+      "title": "Inbound Sales Representative Associate - Voice",
+      "experience_text": "0-2 years",
+      "experience_band": "2",
+      "location": "Bengaluru",
+      "canonical_url": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01678817_en",
+      "posted_date": "2026-12-08",
+      "closing_date": null,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "liveness": "live",
+      "absent_runs": 0
+    },
+    {
+      "company": "Accenture",
+      "job_id": "AIOC-S01678816",
+      "title": "Inbound Sales Representative Associate - Voice",
+      "experience_text": "0-2 years",
+      "experience_band": "2",
+      "location": "Bengaluru",
+      "canonical_url": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01678816_en",
+      "posted_date": "2026-12-08",
+      "closing_date": null,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "liveness": "live",
+      "absent_runs": 0
+    },
+    {
+      "company": "Accenture",
+      "job_id": "AIOC-S01678815",
+      "title": "Inbound Sales Representative Associate - Voice",
+      "experience_text": "0-2 years",
+      "experience_band": "2",
+      "location": "Bengaluru",
+      "canonical_url": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01678815_en",
+      "posted_date": "2026-12-08",
+      "closing_date": null,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "liveness": "live",
+      "absent_runs": 0
+    },
+    {
+      "company": "Accenture",
+      "job_id": "AIOC-S01678814",
+      "title": "Inbound Sales Representative Associate - Voice",
+      "experience_text": "0-2 years",
+      "experience_band": "2",
+      "location": "Bengaluru",
+      "canonical_url": "https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01678814_en",
       "posted_date": "2026-12-08",
       "closing_date": null,
       "first_seen": "2026-12-14",
@@ -11427,8 +12283,8 @@
       "closing_date": null,
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-14",
-      "liveness": "live",
-      "absent_runs": 0
+      "liveness": "absent",
+      "absent_runs": 1
     },
     {
       "company": "Accenture",
@@ -13662,8 +14518,8 @@
       "closing_date": null,
       "first_seen": "2026-11-23",
       "last_seen": "2026-12-14",
-      "liveness": "live",
-      "absent_runs": 0
+      "liveness": "absent",
+      "absent_runs": 1
     },
     {
       "company": "Accenture",
@@ -13677,8 +14533,8 @@
       "closing_date": null,
       "first_seen": "2026-11-27",
       "last_seen": "2026-12-14",
-      "liveness": "live",
-      "absent_runs": 0
+      "liveness": "absent",
+      "absent_runs": 1
     },
     {
       "company": "Accenture",
@@ -13827,8 +14683,8 @@
       "closing_date": null,
       "first_seen": "2026-11-28",
       "last_seen": "2026-12-14",
-      "liveness": "live",
-      "absent_runs": 0
+      "liveness": "absent",
+      "absent_runs": 1
     },
     {
       "company": "Accenture",
@@ -13872,8 +14728,8 @@
       "closing_date": null,
       "first_seen": "2026-11-28",
       "last_seen": "2026-12-14",
-      "liveness": "live",
-      "absent_runs": 0
+      "liveness": "absent",
+      "absent_runs": 1
     },
     {
       "company": "Accenture",
@@ -13902,8 +14758,8 @@
       "closing_date": null,
       "first_seen": "2026-11-29",
       "last_seen": "2026-12-14",
-      "liveness": "live",
-      "absent_runs": 0
+      "liveness": "absent",
+      "absent_runs": 1
     },
     {
       "company": "Accenture",
