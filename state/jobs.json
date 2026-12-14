@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "as_of": "2026-12-14",
-  "checked_at": "2026-12-14T12:00+05:30",
+  "checked_at": "2026-12-14T15:00+05:30",
   "companies": {
     "Siemens": {
       "status": "ok",
       "detail": "liveness 9/10",
-      "last_success": "2026-12-14T12:00+05:30",
-      "last_attempt": "2026-12-14T12:00+05:30",
+      "last_success": "2026-12-14T15:00+05:30",
+      "last_attempt": "2026-12-14T15:00+05:30",
       "stale_since": null,
       "listing_total": null,
       "last_discovery_attempt": "2026-12-13T18:00+05:30",
@@ -270,14 +270,6 @@
       "removal_hold": null,
       "pulls": [
         {
-          "at": "2026-12-13T21:00+05:30",
-          "result": "accepted",
-          "published": 10,
-          "added": 0,
-          "removed": 0,
-          "took": 52
-        },
-        {
           "at": "2026-12-14T00:00+05:30",
           "result": "accepted",
           "published": 10,
@@ -316,14 +308,22 @@
           "added": 0,
           "removed": 0,
           "took": 53
+        },
+        {
+          "at": "2026-12-14T15:00+05:30",
+          "result": "accepted",
+          "published": 10,
+          "added": 0,
+          "removed": 0,
+          "took": 66
         }
       ]
     },
     "JPMorganChase": {
       "status": "ok",
       "detail": "listing 105",
-      "last_success": "2026-12-14T12:00+05:30",
-      "last_attempt": "2026-12-14T12:00+05:30",
+      "last_success": "2026-12-14T15:00+05:30",
+      "last_attempt": "2026-12-14T15:00+05:30",
       "stale_since": null,
       "listing_total": 105,
       "last_discovery_attempt": null,
@@ -429,7 +429,7 @@
         "210796586": "2026-11-04#bf7476cfa6ab",
         "210796658": "2026-11-04#a8edd982cb66",
         "210796962": "2026-11-03#03a195f49dd7",
-        "210797014": "2026-12-08#a2f1303a5231",
+        "210797014": "2026-12-14#e2668ed62130",
         "210797337": "2026-10-31#86696a7ccd17",
         "210797401": "2026-10-31#54964f2f9614",
         "210797851": "2026-10-31#4740f764e023",
@@ -509,7 +509,7 @@
         "210803804": "2026-11-17#50eed55da57e",
         "210803833": "2026-12-08#3baf756541eb",
         "210803875": "2026-12-07#c6d216e4ce0e",
-        "210803977": "2026-11-21#758ce69c5165",
+        "210803977": "2026-12-14#36674cf408d6",
         "210804072": "2026-11-04#d4a20f298267",
         "210804197": "2026-12-08#0f963e9a89e4",
         "210804223": "2026-10-31#54291b3d78a7",
@@ -558,7 +558,7 @@
         "210807403": "2026-11-09#26c51a1b60d1",
         "210807406": "2026-11-12#5dcf9eb300a0",
         "210807407": "2026-11-10#255882652094",
-        "210807410": "2026-12-11#a4058cfb29c0",
+        "210807410": "2026-12-14#49fde046bec2",
         "210807414": "2026-11-24#8518e9fb08e7",
         "210807419": "2026-11-10#6cbfc3352abf",
         "210807427": "2026-12-11#2a11254e50c0",
@@ -675,14 +675,6 @@
       "removal_hold": null,
       "pulls": [
         {
-          "at": "2026-12-13T21:00+05:30",
-          "result": "accepted",
-          "published": 15,
-          "added": 0,
-          "removed": 0,
-          "took": 32
-        },
-        {
           "at": "2026-12-14T00:00+05:30",
           "result": "accepted",
           "published": 14,
@@ -721,6 +713,14 @@
           "added": 1,
           "removed": 0,
           "took": 37
+        },
+        {
+          "at": "2026-12-14T15:00+05:30",
+          "result": "accepted",
+          "published": 15,
+          "added": 1,
+          "removed": 1,
+          "took": 37
         }
       ]
     },
@@ -728,7 +728,7 @@
       "status": "stale",
       "detail": "workday listing incomplete or unavailable",
       "last_success": "2026-12-02T03:00+05:30",
-      "last_attempt": "2026-12-14T12:00+05:30",
+      "last_attempt": "2026-12-14T15:00+05:30",
       "stale_since": "2026-12-02T06:00+05:30",
       "listing_total": 1104,
       "last_discovery_attempt": null,
@@ -1149,14 +1149,6 @@
       "removal_hold": null,
       "pulls": [
         {
-          "at": "2026-12-13T21:00+05:30",
-          "result": "held",
-          "published": 2,
-          "added": 0,
-          "removed": 0,
-          "took": 24
-        },
-        {
           "at": "2026-12-14T00:00+05:30",
           "result": "held",
           "published": 2,
@@ -1195,28 +1187,28 @@
           "added": 0,
           "removed": 0,
           "took": 43
+        },
+        {
+          "at": "2026-12-14T15:00+05:30",
+          "result": "held",
+          "published": 2,
+          "added": 0,
+          "removed": 0,
+          "took": 20
         }
       ]
     },
     "GE Vernova": {
       "status": "ok",
-      "detail": "listing 109",
-      "last_success": "2026-12-14T12:00+05:30",
-      "last_attempt": "2026-12-14T12:00+05:30",
+      "detail": "listing 107",
+      "last_success": "2026-12-14T15:00+05:30",
+      "last_attempt": "2026-12-14T15:00+05:30",
       "stale_since": null,
-      "listing_total": 109,
+      "listing_total": 107,
       "last_discovery_attempt": null,
       "screened": {},
       "removal_hold": null,
       "pulls": [
-        {
-          "at": "2026-12-13T21:00+05:30",
-          "result": "accepted",
-          "published": 8,
-          "added": 0,
-          "removed": 0,
-          "took": 13
-        },
         {
           "at": "2026-12-14T00:00+05:30",
           "result": "accepted",
@@ -1256,15 +1248,23 @@
           "added": 0,
           "removed": 0,
           "took": 14
+        },
+        {
+          "at": "2026-12-14T15:00+05:30",
+          "result": "accepted",
+          "published": 7,
+          "added": 0,
+          "removed": 0,
+          "took": 14
         }
       ]
     },
     "IQVIA": {
-      "status": "ok",
-      "detail": "listing 26 across 3 searches",
+      "status": "stale",
+      "detail": "workday listing incomplete or unavailable",
       "last_success": "2026-12-14T12:00+05:30",
-      "last_attempt": "2026-12-14T12:00+05:30",
-      "stale_since": null,
+      "last_attempt": "2026-12-14T15:00+05:30",
+      "stale_since": "2026-12-14T15:00+05:30",
       "listing_total": 26,
       "last_discovery_attempt": null,
       "screened": {
@@ -1376,14 +1376,6 @@
       "removal_hold": null,
       "pulls": [
         {
-          "at": "2026-12-13T21:00+05:30",
-          "result": "accepted",
-          "published": 6,
-          "added": 0,
-          "removed": 0,
-          "took": 30
-        },
-        {
           "at": "2026-12-14T00:00+05:30",
           "result": "accepted",
           "published": 5,
@@ -1422,28 +1414,28 @@
           "added": 0,
           "removed": 0,
           "took": 16
+        },
+        {
+          "at": "2026-12-14T15:00+05:30",
+          "result": "held",
+          "published": 5,
+          "added": 0,
+          "removed": 0,
+          "took": 12
         }
       ]
     },
     "ZS": {
       "status": "ok",
-      "detail": "listing 51",
-      "last_success": "2026-12-14T12:00+05:30",
-      "last_attempt": "2026-12-14T12:00+05:30",
+      "detail": "listing 53",
+      "last_success": "2026-12-14T15:00+05:30",
+      "last_attempt": "2026-12-14T15:00+05:30",
       "stale_since": null,
-      "listing_total": 51,
+      "listing_total": 53,
       "last_discovery_attempt": null,
       "screened": {},
       "removal_hold": null,
       "pulls": [
-        {
-          "at": "2026-12-13T21:00+05:30",
-          "result": "accepted",
-          "published": 1,
-          "added": 0,
-          "removed": 0,
-          "took": 38
-        },
         {
           "at": "2026-12-14T00:00+05:30",
           "result": "accepted",
@@ -1483,16 +1475,24 @@
           "added": 0,
           "removed": 0,
           "took": 38
+        },
+        {
+          "at": "2026-12-14T15:00+05:30",
+          "result": "accepted",
+          "published": 2,
+          "added": 1,
+          "removed": 0,
+          "took": 43
         }
       ]
     },
     "Accenture": {
       "status": "ok",
-      "detail": "listing 861",
-      "last_success": "2026-12-14T12:00+05:30",
-      "last_attempt": "2026-12-14T12:00+05:30",
+      "detail": "listing 860",
+      "last_success": "2026-12-14T15:00+05:30",
+      "last_attempt": "2026-12-14T15:00+05:30",
       "stale_since": null,
-      "listing_total": 861,
+      "listing_total": 860,
       "last_discovery_attempt": null,
       "screened": {
         "14066808": "2026-11-07#56bba38d1f52",
@@ -2230,14 +2230,6 @@
       "removal_hold": null,
       "pulls": [
         {
-          "at": "2026-12-13T21:00+05:30",
-          "result": "accepted",
-          "published": 346,
-          "added": 0,
-          "removed": 0,
-          "took": 16
-        },
-        {
           "at": "2026-12-14T00:00+05:30",
           "result": "accepted",
           "published": 344,
@@ -2276,14 +2268,22 @@
           "added": 0,
           "removed": 6,
           "took": 16
+        },
+        {
+          "at": "2026-12-14T15:00+05:30",
+          "result": "accepted",
+          "published": 397,
+          "added": 0,
+          "removed": 0,
+          "took": 16
         }
       ]
     },
     "Lilly": {
       "status": "ok",
       "detail": "listing 12",
-      "last_success": "2026-12-14T12:00+05:30",
-      "last_attempt": "2026-12-14T12:00+05:30",
+      "last_success": "2026-12-14T15:00+05:30",
+      "last_attempt": "2026-12-14T15:00+05:30",
       "stale_since": null,
       "listing_total": 12,
       "last_discovery_attempt": null,
@@ -2338,14 +2338,6 @@
       "removal_hold": null,
       "pulls": [
         {
-          "at": "2026-12-13T21:00+05:30",
-          "result": "accepted",
-          "published": 1,
-          "added": 0,
-          "removed": 0,
-          "took": 7
-        },
-        {
           "at": "2026-12-14T00:00+05:30",
           "result": "accepted",
           "published": 1,
@@ -2384,16 +2376,24 @@
           "added": 0,
           "removed": 0,
           "took": 7
+        },
+        {
+          "at": "2026-12-14T15:00+05:30",
+          "result": "accepted",
+          "published": 1,
+          "added": 0,
+          "removed": 0,
+          "took": 7
         }
       ]
     },
     "AstraZeneca": {
       "status": "ok",
-      "detail": "listing 15",
-      "last_success": "2026-12-14T12:00+05:30",
-      "last_attempt": "2026-12-14T12:00+05:30",
+      "detail": "listing 17",
+      "last_success": "2026-12-14T15:00+05:30",
+      "last_attempt": "2026-12-14T15:00+05:30",
       "stale_since": null,
-      "listing_total": 15,
+      "listing_total": 17,
       "last_discovery_attempt": null,
       "screened": {
         "100375885808": "2026-11-02#b672030c94ab",
@@ -2517,14 +2517,6 @@
       "removal_hold": null,
       "pulls": [
         {
-          "at": "2026-12-13T21:00+05:30",
-          "result": "accepted",
-          "published": 0,
-          "added": 0,
-          "removed": 0,
-          "took": 4
-        },
-        {
           "at": "2026-12-14T00:00+05:30",
           "result": "accepted",
           "published": 0,
@@ -2563,6 +2555,14 @@
           "added": 0,
           "removed": 0,
           "took": 3
+        },
+        {
+          "at": "2026-12-14T15:00+05:30",
+          "result": "accepted",
+          "published": 0,
+          "added": 0,
+          "removed": 0,
+          "took": 3
         }
       ]
     },
@@ -2570,7 +2570,7 @@
       "status": "stale",
       "detail": "workday listing incomplete or unavailable",
       "last_success": "2026-12-14T09:00+05:30",
-      "last_attempt": "2026-12-14T12:00+05:30",
+      "last_attempt": "2026-12-14T15:00+05:30",
       "stale_since": "2026-12-14T12:00+05:30",
       "listing_total": 125,
       "last_discovery_attempt": null,
@@ -2621,14 +2621,6 @@
       "removal_hold": null,
       "pulls": [
         {
-          "at": "2026-12-13T21:00+05:30",
-          "result": "held",
-          "published": 1,
-          "added": 0,
-          "removed": 0,
-          "took": 8
-        },
-        {
           "at": "2026-12-14T00:00+05:30",
           "result": "held",
           "published": 0,
@@ -2667,14 +2659,22 @@
           "added": 0,
           "removed": 0,
           "took": 24
+        },
+        {
+          "at": "2026-12-14T15:00+05:30",
+          "result": "held",
+          "published": 0,
+          "added": 0,
+          "removed": 0,
+          "took": 28
         }
       ]
     },
     "GE Aerospace": {
       "status": "ok",
       "detail": "listing 4",
-      "last_success": "2026-12-14T12:00+05:30",
-      "last_attempt": "2026-12-14T12:00+05:30",
+      "last_success": "2026-12-14T15:00+05:30",
+      "last_attempt": "2026-12-14T15:00+05:30",
       "stale_since": null,
       "listing_total": 4,
       "last_discovery_attempt": null,
@@ -2698,14 +2698,6 @@
       },
       "removal_hold": null,
       "pulls": [
-        {
-          "at": "2026-12-13T21:00+05:30",
-          "result": "accepted",
-          "published": 0,
-          "added": 0,
-          "removed": 0,
-          "took": 8
-        },
         {
           "at": "2026-12-14T00:00+05:30",
           "result": "accepted",
@@ -2745,14 +2737,22 @@
           "added": 0,
           "removed": 0,
           "took": 5
+        },
+        {
+          "at": "2026-12-14T15:00+05:30",
+          "result": "accepted",
+          "published": 0,
+          "added": 0,
+          "removed": 0,
+          "took": 7
         }
       ]
     },
     "Fractal": {
       "status": "ok",
       "detail": "listing 68",
-      "last_success": "2026-12-14T12:00+05:30",
-      "last_attempt": "2026-12-14T12:00+05:30",
+      "last_success": "2026-12-14T15:00+05:30",
+      "last_attempt": "2026-12-14T15:00+05:30",
       "stale_since": null,
       "listing_total": 68,
       "last_discovery_attempt": null,
@@ -2800,14 +2800,6 @@
       "removal_hold": null,
       "pulls": [
         {
-          "at": "2026-12-13T21:00+05:30",
-          "result": "held",
-          "published": 0,
-          "added": 0,
-          "removed": 0,
-          "took": 28
-        },
-        {
           "at": "2026-12-14T00:00+05:30",
           "result": "accepted",
           "published": 0,
@@ -2846,16 +2838,24 @@
           "added": 0,
           "removed": 0,
           "took": 11
+        },
+        {
+          "at": "2026-12-14T15:00+05:30",
+          "result": "accepted",
+          "published": 0,
+          "added": 0,
+          "removed": 0,
+          "took": 16
         }
       ]
     },
     "D. E. Shaw India": {
       "status": "ok",
-      "detail": "catalogue 73",
-      "last_success": "2026-12-14T12:00+05:30",
-      "last_attempt": "2026-12-14T12:00+05:30",
+      "detail": "catalogue 72",
+      "last_success": "2026-12-14T15:00+05:30",
+      "last_attempt": "2026-12-14T15:00+05:30",
       "stale_since": null,
-      "listing_total": 73,
+      "listing_total": 72,
       "last_discovery_attempt": null,
       "screened": {
         "5423": "2026-11-02#190e49c4bbb7",
@@ -2944,14 +2944,6 @@
       "removal_hold": null,
       "pulls": [
         {
-          "at": "2026-12-13T21:00+05:30",
-          "result": "accepted",
-          "published": 0,
-          "added": 0,
-          "removed": 0,
-          "took": 3
-        },
-        {
           "at": "2026-12-14T00:00+05:30",
           "result": "accepted",
           "published": 0,
@@ -2990,16 +2982,24 @@
           "added": 0,
           "removed": 0,
           "took": 3
+        },
+        {
+          "at": "2026-12-14T15:00+05:30",
+          "result": "accepted",
+          "published": 0,
+          "added": 0,
+          "removed": 0,
+          "took": 3
         }
       ]
     },
     "Honeywell": {
       "status": "ok",
-      "detail": "listing 84",
-      "last_success": "2026-12-14T12:00+05:30",
-      "last_attempt": "2026-12-14T12:00+05:30",
+      "detail": "listing 83",
+      "last_success": "2026-12-14T15:00+05:30",
+      "last_attempt": "2026-12-14T15:00+05:30",
       "stale_since": null,
-      "listing_total": 84,
+      "listing_total": 83,
       "last_discovery_attempt": null,
       "screened": {
         "154934": "2026-12-02#97cdd4e175bd",
@@ -3137,14 +3137,6 @@
       "removal_hold": null,
       "pulls": [
         {
-          "at": "2026-12-13T21:00+05:30",
-          "result": "accepted",
-          "published": 9,
-          "added": 0,
-          "removed": 0,
-          "took": 22
-        },
-        {
           "at": "2026-12-14T00:00+05:30",
           "result": "accepted",
           "published": 9,
@@ -3183,28 +3175,28 @@
           "added": 0,
           "removed": 0,
           "took": 26
+        },
+        {
+          "at": "2026-12-14T15:00+05:30",
+          "result": "accepted",
+          "published": 9,
+          "added": 0,
+          "removed": 0,
+          "took": 22
         }
       ]
     },
     "AMD": {
-      "status": "ok",
-      "detail": "listing 140",
+      "status": "stale",
+      "detail": "listing changed during pagination",
       "last_success": "2026-12-14T12:00+05:30",
-      "last_attempt": "2026-12-14T12:00+05:30",
-      "stale_since": null,
+      "last_attempt": "2026-12-14T15:00+05:30",
+      "stale_since": "2026-12-14T15:00+05:30",
       "listing_total": 140,
       "last_discovery_attempt": null,
       "screened": {},
       "removal_hold": null,
       "pulls": [
-        {
-          "at": "2026-12-13T21:00+05:30",
-          "result": "accepted",
-          "published": 8,
-          "added": 0,
-          "removed": 0,
-          "took": 92
-        },
         {
           "at": "2026-12-14T00:00+05:30",
           "result": "accepted",
@@ -3244,16 +3236,24 @@
           "added": 0,
           "removed": 0,
           "took": 88
+        },
+        {
+          "at": "2026-12-14T15:00+05:30",
+          "result": "held",
+          "published": 8,
+          "added": 0,
+          "removed": 0,
+          "took": 69
         }
       ]
     },
     "Qualcomm": {
       "status": "ok",
-      "detail": "listing 372",
-      "last_success": "2026-12-14T12:00+05:30",
-      "last_attempt": "2026-12-14T12:00+05:30",
+      "detail": "listing 375",
+      "last_success": "2026-12-14T15:00+05:30",
+      "last_attempt": "2026-12-14T15:00+05:30",
       "stale_since": null,
-      "listing_total": 372,
+      "listing_total": 375,
       "last_discovery_attempt": null,
       "screened": {
         "446704787413": "2026-12-02#786e033e6e35",
@@ -3429,7 +3429,7 @@
         "446721467716": "2026-11-04#cd67b064d3f8",
         "446721481033": "2026-11-03#7583dab3335f",
         "446721499575": "2026-11-03#b4c95146d324",
-        "446721526104": "2026-11-03#1f8895423399",
+        "446721526104": "2026-12-14#ad5eecc327ff",
         "446721549215": "2026-11-03#92481a82c6c1",
         "446721561410": "2026-11-03#998e2407d5eb",
         "446721582625": "2026-11-03#0487b48c2b44",
@@ -3549,22 +3549,17 @@
         "446722554088": "2026-12-09#24f0d2a6dc71",
         "446722572680": "2026-12-09#5ee835ce65ff",
         "446722572903": "2026-12-09#aaeaa8a07ae9",
+        "446722576607": "2026-12-14#0a69a1be050d",
         "446722581214": "2026-12-09#e4e8cbd07594",
         "446722600692": "2026-12-10#edb05be36a60",
+        "446722621779": "2026-12-14#c0671ed4ecfe",
+        "446722621836": "2026-12-14#c0671ed4ecfe",
         "446722638412": "2026-12-14#e4972d1992e7",
         "446722638419": "2026-12-14#4e29e2ecb59b",
         "446722641697": "2026-12-12#6e92c7c01957"
       },
       "removal_hold": null,
       "pulls": [
-        {
-          "at": "2026-12-13T21:00+05:30",
-          "result": "accepted",
-          "published": 29,
-          "added": 0,
-          "removed": 0,
-          "took": 78
-        },
         {
           "at": "2026-12-14T00:00+05:30",
           "result": "accepted",
@@ -3604,16 +3599,24 @@
           "added": 0,
           "removed": 0,
           "took": 93
+        },
+        {
+          "at": "2026-12-14T15:00+05:30",
+          "result": "accepted",
+          "published": 29,
+          "added": 1,
+          "removed": 0,
+          "took": 81
         }
       ]
     },
     "Deloitte": {
       "status": "ok",
-      "detail": "listing 901 across 3 searches",
-      "last_success": "2026-12-14T12:00+05:30",
-      "last_attempt": "2026-12-14T12:00+05:30",
+      "detail": "listing 912 across 3 searches",
+      "last_success": "2026-12-14T15:00+05:30",
+      "last_attempt": "2026-12-14T15:00+05:30",
       "stale_since": null,
-      "listing_total": 901,
+      "listing_total": 912,
       "last_discovery_attempt": null,
       "screened": {
         "50711244": "2026-11-09#c6bb73dbd487",
@@ -3660,6 +3663,7 @@
         "58064344": "2026-11-09#ef1292bda67f",
         "58068544": "2026-11-09#2efbefd30812",
         "58075244": "2026-11-09#eaaeb7092c40",
+        "58075744": "2026-12-14#1902d3aa94eb",
         "58076144": "2026-12-04#a8df8e6d9800",
         "58076244": "2026-11-09#ad7d7cb41942",
         "58082744": "2026-11-12#b5f137ccc5d7",
@@ -4076,7 +4080,7 @@
         "60629744": "2026-11-07#807490070ed3",
         "60632844": "2026-11-19#dbb011c71b3c",
         "60637644": "2026-11-07#bbaff751575f",
-        "60643144": "2026-11-07#824c3beadd57",
+        "60643144": "2026-12-14#0b4fef58e8c3",
         "60644544": "2026-12-10#31091e9302a0",
         "60649544": "2026-11-07#7aea4cd62115",
         "60659944": "2026-11-07#24133a3728ba",
@@ -5029,18 +5033,21 @@
         "62321244": "2026-12-14#d5a32c14c5e7",
         "62322044": "2026-12-14#55ef7a7df562",
         "62322744": "2026-12-14#3828e8f11b74",
-        "62323044": "2026-12-14#6881b2d094ec"
+        "62323044": "2026-12-14#6881b2d094ec",
+        "62326844": "2026-12-14#3d450149fd98",
+        "62330344": "2026-12-14#6d645e14dfd6",
+        "62330744": "2026-12-14#80256970fa87",
+        "62331144": "2026-12-14#1dd1575a9151",
+        "62331244": "2026-12-14#93568d6381aa",
+        "62331444": "2026-12-14#888020cbd0ee",
+        "62331744": "2026-12-14#2754ccdc7c32",
+        "62331844": "2026-12-14#ef3a3c627ab0",
+        "62332144": "2026-12-14#9be5e3847d46",
+        "62332344": "2026-12-14#56082b75d999",
+        "62333044": "2026-12-14#500c8dd55e60"
       },
       "removal_hold": null,
       "pulls": [
-        {
-          "at": "2026-12-13T21:00+05:30",
-          "result": "accepted",
-          "published": 77,
-          "added": 0,
-          "removed": 0,
-          "took": 95
-        },
         {
           "at": "2026-12-14T00:00+05:30",
           "result": "held",
@@ -5080,14 +5087,22 @@
           "added": 1,
           "removed": 0,
           "took": 103
+        },
+        {
+          "at": "2026-12-14T15:00+05:30",
+          "result": "accepted",
+          "published": 77,
+          "added": 1,
+          "removed": 0,
+          "took": 119
         }
       ]
     },
     "EY": {
       "status": "ok",
       "detail": "listing 1248 across 3 searches",
-      "last_success": "2026-12-14T12:00+05:30",
-      "last_attempt": "2026-12-14T12:00+05:30",
+      "last_success": "2026-12-14T15:00+05:30",
+      "last_attempt": "2026-12-14T15:00+05:30",
       "stale_since": null,
       "listing_total": 1248,
       "last_discovery_attempt": null,
@@ -7187,14 +7202,6 @@
       "removal_hold": null,
       "pulls": [
         {
-          "at": "2026-12-13T21:00+05:30",
-          "result": "accepted",
-          "published": 96,
-          "added": 0,
-          "removed": 0,
-          "took": 125
-        },
-        {
           "at": "2026-12-14T00:00+05:30",
           "result": "accepted",
           "published": 92,
@@ -7233,16 +7240,24 @@
           "added": 0,
           "removed": 0,
           "took": 125
+        },
+        {
+          "at": "2026-12-14T15:00+05:30",
+          "result": "accepted",
+          "published": 95,
+          "added": 0,
+          "removed": 0,
+          "took": 132
         }
       ]
     },
     "Amazon": {
       "status": "ok",
-      "detail": "listing 1006 across 2 searches",
-      "last_success": "2026-12-14T12:00+05:30",
-      "last_attempt": "2026-12-14T12:00+05:30",
+      "detail": "listing 1002 across 2 searches",
+      "last_success": "2026-12-14T15:00+05:30",
+      "last_attempt": "2026-12-14T15:00+05:30",
       "stale_since": null,
-      "listing_total": 1006,
+      "listing_total": 1002,
       "last_discovery_attempt": null,
       "screened": {
         "10576634": "2026-11-12#59f4bdd8a714",
@@ -7794,6 +7809,7 @@
         "10625261": "2026-12-10#41ebfa1a391b",
         "10625354": "2026-12-10#88891a3d523e",
         "10625404": "2026-12-10#de23b15765c7",
+        "10625469": "2026-12-14#a90d80036bcb",
         "10625709": "2026-12-10#1b4c965a752f",
         "10626357": "2026-12-11#e86463a7ba98",
         "10626638": "2026-12-11#37caa7682471",
@@ -7812,18 +7828,11 @@
         "10627378": "2026-12-12#c6a2b3ada2e4",
         "10627461": "2026-12-12#473b856484c1",
         "10627524": "2026-12-13#ecad9b699822",
-        "10627650": "2026-12-14#75115a6e4cb7"
+        "10627650": "2026-12-14#75115a6e4cb7",
+        "10627655": "2026-12-14#8f969d67dbbd"
       },
       "removal_hold": null,
       "pulls": [
-        {
-          "at": "2026-12-13T21:00+05:30",
-          "result": "accepted",
-          "published": 133,
-          "added": 0,
-          "removed": 0,
-          "took": 21
-        },
         {
           "at": "2026-12-14T00:00+05:30",
           "result": "accepted",
@@ -7863,16 +7872,24 @@
           "added": 7,
           "removed": 0,
           "took": 29
+        },
+        {
+          "at": "2026-12-14T15:00+05:30",
+          "result": "accepted",
+          "published": 137,
+          "added": 1,
+          "removed": 0,
+          "took": 24
         }
       ]
     },
     "Tesco": {
       "status": "ok",
-      "detail": "listing 47",
-      "last_success": "2026-12-14T12:00+05:30",
-      "last_attempt": "2026-12-14T12:00+05:30",
+      "detail": "listing 53",
+      "last_success": "2026-12-14T15:00+05:30",
+      "last_attempt": "2026-12-14T15:00+05:30",
       "stale_since": null,
-      "listing_total": 47,
+      "listing_total": 53,
       "last_discovery_attempt": null,
       "screened": {
         "161687": "2026-11-19#ffa710bdbc3d",
@@ -7961,18 +7978,12 @@
         "222009": "2026-12-07#0a03643f93da",
         "222010": "2026-12-07#459f52fdf80b",
         "222296": "2026-12-07#71385c525354",
-        "222561": "2026-12-11#b4aedce07fc3"
+        "222561": "2026-12-11#b4aedce07fc3",
+        "222694": "2026-12-14#acf397d36cb4",
+        "222899": "2026-12-14#8ebfb7cd7f62"
       },
       "removal_hold": null,
       "pulls": [
-        {
-          "at": "2026-12-13T21:00+05:30",
-          "result": "accepted",
-          "published": 13,
-          "added": 0,
-          "removed": 0,
-          "took": 20
-        },
         {
           "at": "2026-12-14T00:00+05:30",
           "result": "accepted",
@@ -8012,14 +8023,22 @@
           "added": 1,
           "removed": 0,
           "took": 22
+        },
+        {
+          "at": "2026-12-14T15:00+05:30",
+          "result": "accepted",
+          "published": 21,
+          "added": 7,
+          "removed": 0,
+          "took": 48
         }
       ]
     },
     "Novotech": {
       "status": "ok",
       "detail": "listing 21",
-      "last_success": "2026-12-14T12:00+05:30",
-      "last_attempt": "2026-12-14T12:00+05:30",
+      "last_success": "2026-12-14T15:00+05:30",
+      "last_attempt": "2026-12-14T15:00+05:30",
       "stale_since": null,
       "listing_total": 21,
       "last_discovery_attempt": null,
@@ -8038,14 +8057,6 @@
       },
       "removal_hold": null,
       "pulls": [
-        {
-          "at": "2026-12-13T21:00+05:30",
-          "result": "accepted",
-          "published": 8,
-          "added": 0,
-          "removed": 0,
-          "took": 20
-        },
         {
           "at": "2026-12-14T00:00+05:30",
           "result": "accepted",
@@ -8085,15 +8096,23 @@
           "added": 0,
           "removed": 0,
           "took": 19
+        },
+        {
+          "at": "2026-12-14T15:00+05:30",
+          "result": "accepted",
+          "published": 8,
+          "added": 0,
+          "removed": 0,
+          "took": 18
         }
       ]
     },
     "S&P Global": {
-      "status": "ok",
-      "detail": "listing 14",
+      "status": "stale",
+      "detail": "detail endpoint unavailable",
       "last_success": "2026-12-14T12:00+05:30",
-      "last_attempt": "2026-12-14T12:00+05:30",
-      "stale_since": null,
+      "last_attempt": "2026-12-14T15:00+05:30",
+      "stale_since": "2026-12-14T15:00+05:30",
       "listing_total": 14,
       "last_discovery_attempt": null,
       "screened": {
@@ -8112,14 +8131,6 @@
       },
       "removal_hold": null,
       "pulls": [
-        {
-          "at": "2026-12-13T21:00+05:30",
-          "result": "accepted",
-          "published": 0,
-          "added": 0,
-          "removed": 0,
-          "took": 5
-        },
         {
           "at": "2026-12-14T00:00+05:30",
           "result": "accepted",
@@ -8159,14 +8170,22 @@
           "added": 1,
           "removed": 0,
           "took": 3
+        },
+        {
+          "at": "2026-12-14T15:00+05:30",
+          "result": "held",
+          "published": 1,
+          "added": 0,
+          "removed": 0,
+          "took": 4
         }
       ]
     },
     "Emerson": {
       "status": "ok",
       "detail": "listing 15",
-      "last_success": "2026-12-14T12:00+05:30",
-      "last_attempt": "2026-12-14T12:00+05:30",
+      "last_success": "2026-12-14T15:00+05:30",
+      "last_attempt": "2026-12-14T15:00+05:30",
       "stale_since": null,
       "listing_total": 15,
       "last_discovery_attempt": null,
@@ -8188,14 +8207,6 @@
       },
       "removal_hold": null,
       "pulls": [
-        {
-          "at": "2026-12-13T21:00+05:30",
-          "result": "accepted",
-          "published": 0,
-          "added": 0,
-          "removed": 0,
-          "took": 5
-        },
         {
           "at": "2026-12-14T00:00+05:30",
           "result": "accepted",
@@ -8235,16 +8246,24 @@
           "added": 0,
           "removed": 0,
           "took": 4
+        },
+        {
+          "at": "2026-12-14T15:00+05:30",
+          "result": "accepted",
+          "published": 0,
+          "added": 0,
+          "removed": 0,
+          "took": 4
         }
       ]
     },
     "HSBC": {
       "status": "ok",
-      "detail": "listing 30",
-      "last_success": "2026-12-14T12:00+05:30",
-      "last_attempt": "2026-12-14T12:00+05:30",
+      "detail": "listing 38",
+      "last_success": "2026-12-14T15:00+05:30",
+      "last_attempt": "2026-12-14T15:00+05:30",
       "stale_since": null,
-      "listing_total": 30,
+      "listing_total": 38,
       "last_discovery_attempt": null,
       "screened": {
         "563774612513105": "2026-11-19#46d7e52a95ee",
@@ -8354,6 +8373,7 @@
         "563774612764353": "2026-12-09#f3dd6ae14591",
         "563774612793734": "2026-12-09#5d44f3fb20d0",
         "563774612793742": "2026-12-10#630e17fd06f3",
+        "563774612793873": "2026-12-14#28cf17dc0426",
         "563774612794231": "2026-12-11#7c7b98a08c1f",
         "563774612794536": "2026-12-08#8ba21c48b92a",
         "563774612796953": "2026-12-11#5b8221d25a25",
@@ -8364,14 +8384,6 @@
       },
       "removal_hold": null,
       "pulls": [
-        {
-          "at": "2026-12-13T21:00+05:30",
-          "result": "accepted",
-          "published": 29,
-          "added": 0,
-          "removed": 0,
-          "took": 41
-        },
         {
           "at": "2026-12-14T00:00+05:30",
           "result": "accepted",
@@ -8411,6 +8423,14 @@
           "added": 1,
           "removed": 0,
           "took": 45
+        },
+        {
+          "at": "2026-12-14T15:00+05:30",
+          "result": "accepted",
+          "published": 30,
+          "added": 0,
+          "removed": 0,
+          "took": 41
         }
       ]
     }
@@ -8584,15 +8604,15 @@
     },
     {
       "company": "JPMorganChase",
-      "job_id": "210815430",
-      "title": "Data Operations Analyst",
-      "experience_text": "1 years of experience delivering data-driven problem solving or equivalent experience Proven ability to gather and analyze complex data and…",
-      "experience_band": "1",
-      "location": "Bengaluru and Mumbai",
-      "canonical_url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815430",
-      "posted_date": "2026-12-11",
-      "closing_date": "2026-12-20",
-      "first_seen": "2026-12-11",
+      "job_id": "210787750",
+      "title": "CRE Environmental Risk Review Analyst",
+      "experience_text": "2-4 years of experience in analyzing environmental reports relating to real estate lending and loan administration, risk management and los…",
+      "experience_band": "2",
+      "location": "Bengaluru",
+      "canonical_url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210787750",
+      "posted_date": "2026-12-14",
+      "closing_date": "2026-12-16",
+      "first_seen": "2026-12-14",
       "last_seen": "2026-12-14",
       "liveness": "live",
       "absent_runs": 0
@@ -8998,6 +9018,21 @@
       "posted_date": "2026-12-09",
       "closing_date": "2026-12-15",
       "first_seen": "2026-12-10",
+      "last_seen": "2026-12-14",
+      "liveness": "live",
+      "absent_runs": 0
+    },
+    {
+      "company": "ZS",
+      "job_id": "68250",
+      "title": "AI Engineering Associate",
+      "experience_text": "Not stated",
+      "experience_band": "n",
+      "location": "Bengaluru and Pune",
+      "canonical_url": "https://jobs.zs.com/jobs/68250",
+      "posted_date": "2026-12-14",
+      "closing_date": null,
+      "first_seen": "2026-12-14",
       "last_seen": "2026-12-14",
       "liveness": "live",
       "absent_runs": 0
@@ -15259,6 +15294,21 @@
     },
     {
       "company": "Qualcomm",
+      "job_id": "446721997186",
+      "title": "Engineer",
+      "experience_text": "Not stated",
+      "experience_band": "n",
+      "location": "Bangalore",
+      "canonical_url": "https://careers.qualcomm.com/careers/job/446721997186",
+      "posted_date": "2026-12-14",
+      "closing_date": null,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "liveness": "live",
+      "absent_runs": 0
+    },
+    {
+      "company": "Qualcomm",
       "job_id": "446722166642",
       "title": "RTL Design(Camera)-Sr engineer",
       "experience_text": "2+ years of experience in programming (e; 2+ years of experience in Image Signal Processing design, development, implementation, and verification",
@@ -16169,7 +16219,7 @@
       "closing_date": "2026-12-17",
       "first_seen": "2026-12-07",
       "last_seen": "2026-12-14",
-      "liveness": "live",
+      "liveness": "unconfirmed",
       "absent_runs": 0
     },
     {
@@ -16528,6 +16578,21 @@
       "posted_date": "2026-11-25",
       "closing_date": "2026-12-19",
       "first_seen": "2026-12-12",
+      "last_seen": "2026-12-14",
+      "liveness": "unconfirmed",
+      "absent_runs": 0
+    },
+    {
+      "company": "Deloitte",
+      "job_id": "60147644",
+      "title": "T&T- Customer- CSAD- Analyst- SMB- Bangalore",
+      "experience_text": "1-7 years of experience in product support, SaaS, or customer support roles MUST have troubleshooting exp",
+      "experience_band": "2",
+      "location": "Bengaluru Eco space",
+      "canonical_url": "https://southasiacareers.deloitte.com/job/Bengaluru/60147644/",
+      "posted_date": "2026-11-25",
+      "closing_date": "2026-12-16",
+      "first_seen": "2026-12-14",
       "last_seen": "2026-12-14",
       "liveness": "live",
       "absent_runs": 0
@@ -18349,6 +18414,21 @@
     },
     {
       "company": "Amazon",
+      "job_id": "10627764",
+      "title": "Procurement Executive, 3P QC Procurement",
+      "experience_text": "No number of years stated — see posting for required experience",
+      "experience_band": "n",
+      "location": "Bengaluru",
+      "canonical_url": "https://www.amazon.jobs/en/jobs/10627764/procurement-executive-3p-qc-procurement",
+      "posted_date": "2026-12-14",
+      "closing_date": null,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "liveness": "live",
+      "absent_runs": 0
+    },
+    {
+      "company": "Amazon",
       "job_id": "10627519",
       "title": "ICQA Research Analyst, ICQA",
       "experience_text": "1+ years of customer-facing environment, warehousing, logistics or manufacturing experience",
@@ -19424,8 +19504,8 @@
       "closing_date": null,
       "first_seen": "2026-11-30",
       "last_seen": "2026-12-14",
-      "liveness": "live",
-      "absent_runs": 0
+      "liveness": "absent",
+      "absent_runs": 1
     },
     {
       "company": "Amazon",
@@ -20299,6 +20379,51 @@
     },
     {
       "company": "Tesco",
+      "job_id": "222687",
+      "title": "Associate - Property Delivery Planning",
+      "experience_text": "No number of years stated — see posting for required experience",
+      "experience_band": "n",
+      "location": "Bengaluru",
+      "canonical_url": "https://careers.tesco.com/en_GB/careers/JobDetail/222687",
+      "posted_date": "2026-12-14",
+      "closing_date": "2026-12-20",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "liveness": "live",
+      "absent_runs": 0
+    },
+    {
+      "company": "Tesco",
+      "job_id": "222418",
+      "title": "Associate - CEC Operations",
+      "experience_text": "Not stated",
+      "experience_band": "n",
+      "location": "Bengaluru",
+      "canonical_url": "https://careers.tesco.com/en_GB/careers/JobDetail/222418",
+      "posted_date": "2026-12-14",
+      "closing_date": "2026-12-18",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "liveness": "live",
+      "absent_runs": 0
+    },
+    {
+      "company": "Tesco",
+      "job_id": "222417",
+      "title": "Associate - CEC Operations",
+      "experience_text": "Not stated",
+      "experience_band": "n",
+      "location": "Bengaluru",
+      "canonical_url": "https://careers.tesco.com/en_GB/careers/JobDetail/222417",
+      "posted_date": "2026-12-14",
+      "closing_date": "2026-12-18",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "liveness": "live",
+      "absent_runs": 0
+    },
+    {
+      "company": "Tesco",
       "job_id": "222560",
       "title": "Retail Store Planner",
       "experience_text": "1 to 3 years of experience in relevant field preferred Must have experience in delivering planning and design for Retail Projects Excellent…",
@@ -20353,6 +20478,21 @@
       "posted_date": "2026-12-08",
       "closing_date": "2026-12-14",
       "first_seen": "2026-12-08",
+      "last_seen": "2026-12-14",
+      "liveness": "live",
+      "absent_runs": 0
+    },
+    {
+      "company": "Tesco",
+      "job_id": "222150",
+      "title": "Associate-Payroll Services",
+      "experience_text": "No number of years stated — see posting for required experience",
+      "experience_band": "n",
+      "location": "Bengaluru",
+      "canonical_url": "https://careers.tesco.com/en_GB/careers/JobDetail/222150",
+      "posted_date": "2026-12-08",
+      "closing_date": "2026-12-15",
+      "first_seen": "2026-12-14",
       "last_seen": "2026-12-14",
       "liveness": "live",
       "absent_runs": 0
@@ -20475,6 +20615,51 @@
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-11",
       "liveness": "unconfirmed",
+      "absent_runs": 0
+    },
+    {
+      "company": "Tesco",
+      "job_id": "221144",
+      "title": "Associate - Tech Support",
+      "experience_text": "Not stated",
+      "experience_band": "n",
+      "location": "Bengaluru",
+      "canonical_url": "https://careers.tesco.com/en_GB/careers/JobDetail/221144",
+      "posted_date": "2026-11-30",
+      "closing_date": "2026-12-20",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "liveness": "live",
+      "absent_runs": 0
+    },
+    {
+      "company": "Tesco",
+      "job_id": "219516",
+      "title": "Associate - Tech Support",
+      "experience_text": "Not stated",
+      "experience_band": "n",
+      "location": "Bengaluru",
+      "canonical_url": "https://careers.tesco.com/en_GB/careers/JobDetail/219516",
+      "posted_date": "2026-11-30",
+      "closing_date": "2026-12-20",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "liveness": "live",
+      "absent_runs": 0
+    },
+    {
+      "company": "Tesco",
+      "job_id": "220709",
+      "title": "Associate Benefits Services",
+      "experience_text": "No number of years stated — see posting for required experience",
+      "experience_band": "n",
+      "location": "Bengaluru",
+      "canonical_url": "https://careers.tesco.com/en_GB/careers/JobDetail/220709",
+      "posted_date": "2026-11-25",
+      "closing_date": "2026-12-15",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "liveness": "live",
       "absent_runs": 0
     },
     {
